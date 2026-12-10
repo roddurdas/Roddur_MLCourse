@@ -1,0 +1,9 @@
+{
+  "status": "COMPLETE_REVIEWED",
+  "completed_at_utc": "2026-10-27T15:27:47.174982+00:00",
+  "individual_fits": 33,
+  "ensembles": 5,
+  "presentation": "Presentation_3_Revised.pdf",
+  "explanation": "WHAT_TO_SAY.md",
+  "scientific_scope": "Methods benchmark and failure diagnosis; full physical retrieval remains unvalidated"
+}

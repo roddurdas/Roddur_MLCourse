@@ -1,0 +1,111 @@
+# Post-gate research contract. This file defines planned experiments; its
+# presence is not evidence that pRT simulations or NPE training have run.
+project:
+  seed: 42
+  output_dir: artifacts/full
+  model_contract_version: 1
+
+parameterization:
+  latent_dimension: 12
+  physical_storage_dimension: 14
+  density_measure: physical_chart
+  physical_chart:
+    - solid_iron_fraction
+    - solid_rock_fraction
+    - f_hhe
+    - x_h2o
+    - x_co2
+    - x_ch4
+    - x_n2
+    - temperature_k
+    - kappa_ir_cm2_g
+    - gamma_visible_ir
+    - cloud_pressure_bar
+    - reference_radius_rearth
+  interior_components: [iron, rock, water, hhe]
+  atmosphere_components: [h2he, h2o, co2, ch4, n2]
+  h2he_number_ratio: [0.85, 0.15]
+  derive_mean_molecular_weight: true
+  f_hhe_bounds: [0.0001, 0.20]
+  scalar_bounds:
+    temperature_k: [200.0, 2500.0]
+    kappa_ir_cm2_g: [0.0001, 1.0]
+    gamma_visible_ir: [0.05, 20.0]
+    cloud_pressure_bar: [0.000001, 100.0]
+    reference_radius_rearth: [0.8, 4.0]
+  log_scaled_scalars:
+    [kappa_ir_cm2_g, gamma_visible_ir, cloud_pressure_bar]
+
+prior:
+  # Priors are declared over independent coordinates; no raw singular simplex
+  # density is evaluated. Concentrations remain hypotheses to sensitivity-test.
+  solid_dirichlet_concentration: [1.0, 1.0, 1.0]
+  log_uniform_f_hhe: true
+  atmosphere_log_ratio_bounds:
+    ln_x_h2o_over_h2he: [-13.8, -0.7]
+    ln_x_co2_over_h2he: [-18.4, -0.7]
+    ln_x_ch4_over_h2he: [-18.4, -0.7]
+    ln_x_n2_over_h2he: [-13.8, 2.3]
+  discrete_model_classes:
+    - primordial_h2he
+    - secondary_high_mu
+  class_handling: separately_trained_or_explicitly_conditioned
+
+observation:
+  scalar_features:
+    - mass_observed_earth
+    - radius_observed_earth
+    - ln_fractional_mass_uncertainty
+    - ln_fractional_radius_uncertainty
+  n_wavelengths_padded: 100
+  packed_order: [scalars, wavelength_um, depth_ppm, uncertainty_ppm, mask]
+  variable_coverage_via_mask: true
+  stellar_and_orbital_context: required_simulator_metadata
+
+simulation:
+  backend: petitRADTRANS_3
+  fidelity_ladder_simulations: [2000, 5000, 10000, 20000]
+  production_simulations: 200000
+  reference_pressure_bar: 10.0
+  instrument_bin_integration: required
+  opacity_hash_manifest: required
+  emulator_discrepancy: required_before_science_inference
+
+model:
+  trainer: sbi.inference.NPE_C
+  density_estimator: zuko_nsf
+  sbi_api_series: "0.27"
+  summary_dimension: 128
+  flow_hidden_features: 256
+  flow_transforms: 8
+  flow_bins: 10
+  normalization: [GroupNorm, LayerNorm]
+  batch_normalization: false
+
+training:
+  rounds:
+    - simulations: 150000
+      proposal: prior
+    - simulations: 50000
+      proposal: round_1_posterior
+  append_proposal_for_targeted_rounds: true
+  batch_size: 512
+  learning_rate: 0.0003
+  validation_fraction: 0.10
+  stop_after_epochs: 25
+  maximum_epochs: 300
+  gradient_clip_norm: 5.0
+  random_seeds: [42, 43, 44]
+
+validation:
+  exact_likelihood_oracle_required: true
+  oracle_same_prior_likelihood_and_nuisance_model: true
+  coverage_levels: [0.50, 0.68, 0.90, 0.95]
+  diagnostics:
+    - simulation_based_calibration_ecdf
+    - rank_c2st
+    - tarp
+    - posterior_predictive_checks
+    - oracle_c2st_and_energy_distance
+  coupling_sensitivity: [none, weak, strong]
+  publication_status: blocked_until_all_gates_pass

@@ -1,0 +1,7 @@
+figure,path,exists,interpretation
+1,results/schematics/fig01_pipeline.png,True,Recreated schematic; optional pRT benchmark inset
+2,results/smoke/figures/fig02_corner_and_PT.png,True,Physical pilot; requires trained posterior; MultiNest comparison is separate
+3,results/smoke/figures/fig03_posterior_predictive.png,True,Physical pilot posterior predictive spectra
+4,results/smoke/figures/fig04_cloudless_counterfactual.png,True,Physical pilot cloudless counterfactual
+5,results/smoke/figures/fig05_coverage.png,True,"Physical pilot held-out coverage, not a calibration claim"
+A.1,results/schematics/figA01_change_of_variables.png,True,Recreated analytic schematic

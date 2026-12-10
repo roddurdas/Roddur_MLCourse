@@ -1,0 +1,22 @@
+{
+  "acceptance_fraction": 0.2878319419157156,
+  "base_posterior_sha256": "1fefa4d7c8e55c521ff2a4ef2b2ad6c5dae2e11ad626ec3005d003f022541b69",
+  "caveat": "Exact posterior-invariant kernel; convergence of other coordinates remains to be checked",
+  "changed_unit_columns": [
+    1,
+    2,
+    3,
+    9
+  ],
+  "invariant_likelihood_coordinates": [
+    "mass",
+    "reference_radius",
+    "temperature",
+    "gas_vmr",
+    "cloud"
+  ],
+  "maximum_radius_change_earth": 1.8209878049901818e-12,
+  "posterior_draws": 22519,
+  "seed": 74404,
+  "steps": 64
+}

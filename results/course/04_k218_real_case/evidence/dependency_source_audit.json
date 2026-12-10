@@ -1,0 +1,12 @@
+{
+  "dependencies_matching_previous_sealed_source": {
+    "coupled_retrieval/__init__.py": "421facb816f5786b2dc036a858bbc7fa35e0835119793596a140713d45ed1205",
+    "coupled_retrieval/_version.py": "d532eb05f3a908857496d285fcec230a270996fa8c03773a083b0dfd62a2b26f",
+    "coupled_retrieval/data/generate_spectra.py": "2ed065fff326096fdbd966fc45cc2af1b07aabbb34189ff8d6a929063931a51f",
+    "coupled_retrieval/data/public_data.py": "b516db5394a8cee122e594b53b461517e6dfd4c17474d9d5efc432ad1db9b62f",
+    "coupled_retrieval/reproducibility.py": "afd68aac1eb7c230af68b8fb7cd095102adeee13cbb6398434f893a499a5801f",
+    "requirements-full-lock.txt": "dc31ca3805954f05b4394fc0e63a7e198813a5273c8bc8bd02eb37a969eb7c2d",
+    "scripts/run_review_study.py": "47ad4697030fd2b916086d30d2da8ce0df27b98e8c99fd7d8e5e9937150d1657"
+  },
+  "stage": "post-run dependency audit"
+}

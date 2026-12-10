@@ -1,0 +1,25 @@
+{
+  "article": "https://doi.org/10.3847/1538-3881/ae0338",
+  "bins": 167,
+  "data_sha256": "d4d8d24a58e7736440b3edc2e4870d108a292d4d0843a94ce8627db23546cd56",
+  "instruments": {
+    "NRS1": 45,
+    "NRS2": 66,
+    "O1": 48,
+    "O2": 8
+  },
+  "likelihood": "Two-piece quadratic approximation to asymmetric quoted depth uncertainties; independent bins; profiled NRS1/NRS2 offsets with 50 ppm Gaussian penalties.",
+  "mass_measurement": {
+    "sigma": 1.35,
+    "units": "Earth masses",
+    "value": 8.63
+  },
+  "measured_broadband_radius_used_as_independent_likelihood": false,
+  "neural_deployment": "BLOCKED: saved training masses 1-8 Earth masses, fixed star/noise/layout, full-model calibration rule failed.",
+  "original_archives_read_only": true,
+  "reason": "Transit radius is encoded in the absolute spectrum. Do not double count it as a pressure-10-bar radius or an independent same-data constraint.",
+  "scientific_scope": "Exploratory joint-forward-model compatibility and sensitivity fits, not posterior intervals, significance, or physical interior measurements.",
+  "source_url": "https://cdsarc.cds.unistra.fr/ftp/J/AJ/170/257/fig4.dat",
+  "stellar_radius_solar": 0.4445,
+  "system_properties_source": "https://arxiv.org/html/2501.18477v2#S4.T3"
+}

@@ -1,0 +1,151 @@
+{
+  "runs": [
+    {
+      "chart_pass": true,
+      "joint_classifier_reject": false,
+      "maximum_physical_sbc": 0.03437836279444251,
+      "name": "analytic_flow_joint_n20000_seed42",
+      "physical_pass": true
+    },
+    {
+      "chart_pass": true,
+      "joint_classifier_reject": false,
+      "maximum_physical_sbc": 0.02719282365378517,
+      "name": "analytic_flow_joint_n20000_seed43",
+      "physical_pass": false
+    },
+    {
+      "chart_pass": true,
+      "joint_classifier_reject": false,
+      "maximum_physical_sbc": 0.03163588566677744,
+      "name": "analytic_flow_joint_n20000_seed44",
+      "physical_pass": true
+    },
+    {
+      "chart_pass": false,
+      "joint_classifier_reject": true,
+      "maximum_physical_sbc": 0.04429790882833351,
+      "name": "analytic_mdn_bulk_n20000_seed42",
+      "physical_pass": false
+    },
+    {
+      "chart_pass": false,
+      "joint_classifier_reject": false,
+      "maximum_physical_sbc": 0.052035769537914445,
+      "name": "analytic_mdn_bulk_n20000_seed43",
+      "physical_pass": false
+    },
+    {
+      "chart_pass": false,
+      "joint_classifier_reject": false,
+      "maximum_physical_sbc": 0.0473260256509046,
+      "name": "analytic_mdn_bulk_n20000_seed44",
+      "physical_pass": false
+    },
+    {
+      "chart_pass": false,
+      "joint_classifier_reject": false,
+      "maximum_physical_sbc": 0.06851064884927782,
+      "name": "analytic_mdn_joint_n20000_seed42",
+      "physical_pass": false
+    },
+    {
+      "chart_pass": false,
+      "joint_classifier_reject": false,
+      "maximum_physical_sbc": 0.06360421995517801,
+      "name": "analytic_mdn_joint_n20000_seed43",
+      "physical_pass": false
+    },
+    {
+      "chart_pass": false,
+      "joint_classifier_reject": false,
+      "maximum_physical_sbc": 0.06784680100419005,
+      "name": "analytic_mdn_joint_n20000_seed44",
+      "physical_pass": false
+    },
+    {
+      "chart_pass": false,
+      "joint_classifier_reject": true,
+      "maximum_physical_sbc": 0.060894878776233674,
+      "name": "prt_flow_joint_n20000_seed42",
+      "physical_pass": false
+    },
+    {
+      "chart_pass": false,
+      "joint_classifier_reject": true,
+      "maximum_physical_sbc": 0.042755876416830485,
+      "name": "prt_flow_joint_n20000_seed43",
+      "physical_pass": false
+    },
+    {
+      "chart_pass": false,
+      "joint_classifier_reject": true,
+      "maximum_physical_sbc": 0.05445336924148225,
+      "name": "prt_flow_joint_n20000_seed44",
+      "physical_pass": false
+    },
+    {
+      "chart_pass": false,
+      "joint_classifier_reject": true,
+      "maximum_physical_sbc": 0.04429790882833351,
+      "name": "prt_mdn_bulk_n20000_seed42",
+      "physical_pass": false
+    },
+    {
+      "chart_pass": false,
+      "joint_classifier_reject": false,
+      "maximum_physical_sbc": 0.052035769537914445,
+      "name": "prt_mdn_bulk_n20000_seed43",
+      "physical_pass": false
+    },
+    {
+      "chart_pass": false,
+      "joint_classifier_reject": false,
+      "maximum_physical_sbc": 0.0473260256509046,
+      "name": "prt_mdn_bulk_n20000_seed44",
+      "physical_pass": false
+    },
+    {
+      "chart_pass": false,
+      "joint_classifier_reject": true,
+      "maximum_physical_sbc": 0.044628627104592145,
+      "name": "prt_mdn_joint_n10000_seed42",
+      "physical_pass": false
+    },
+    {
+      "chart_pass": false,
+      "joint_classifier_reject": true,
+      "maximum_physical_sbc": 0.050652125532407166,
+      "name": "prt_mdn_joint_n20000_seed42",
+      "physical_pass": false
+    },
+    {
+      "chart_pass": false,
+      "joint_classifier_reject": true,
+      "maximum_physical_sbc": 0.0513311231852317,
+      "name": "prt_mdn_joint_n20000_seed43",
+      "physical_pass": false
+    },
+    {
+      "chart_pass": false,
+      "joint_classifier_reject": true,
+      "maximum_physical_sbc": 0.044711271165199684,
+      "name": "prt_mdn_joint_n20000_seed44",
+      "physical_pass": false
+    },
+    {
+      "chart_pass": false,
+      "joint_classifier_reject": true,
+      "maximum_physical_sbc": 0.049537930467870916,
+      "name": "prt_mdn_joint_n2000_seed42",
+      "physical_pass": false
+    },
+    {
+      "chart_pass": false,
+      "joint_classifier_reject": true,
+      "maximum_physical_sbc": 0.045587862921387834,
+      "name": "prt_mdn_joint_n5000_seed42",
+      "physical_pass": false
+    }
+  ]
+}

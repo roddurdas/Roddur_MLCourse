@@ -1,0 +1,378 @@
+[
+  {
+    "index": 0,
+    "error": "ValueError('posterior draw outside prior')"
+  },
+  {
+    "index": 2,
+    "error": "ValueError('posterior draw outside prior')"
+  },
+  {
+    "index": 3,
+    "error": "ValueError('posterior draw outside prior')"
+  },
+  {
+    "index": 5,
+    "error": "ValueError('posterior draw outside prior')"
+  },
+  {
+    "index": 6,
+    "error": "ValueError('posterior draw outside prior')"
+  },
+  {
+    "index": 7,
+    "error": "ValueError('posterior draw outside prior')"
+  },
+  {
+    "index": 9,
+    "error": "ValueError('posterior draw outside prior')"
+  },
+  {
+    "index": 10,
+    "error": "ValueError('posterior draw outside prior')"
+  },
+  {
+    "index": 11,
+    "error": "ValueError('posterior draw outside prior')"
+  },
+  {
+    "index": 12,
+    "error": "ValueError('posterior draw outside prior')"
+  },
+  {
+    "index": 13,
+    "error": "ValueError('posterior draw outside prior')"
+  },
+  {
+    "index": 14,
+    "error": "ValueError('posterior draw outside prior')"
+  },
+  {
+    "index": 15,
+    "error": "ValueError('posterior draw outside prior')"
+  },
+  {
+    "index": 16,
+    "error": "ValueError('posterior draw outside prior')"
+  },
+  {
+    "index": 17,
+    "error": "ValueError('posterior draw outside prior')"
+  },
+  {
+    "index": 18,
+    "error": "ValueError('posterior draw outside prior')"
+  },
+  {
+    "index": 19,
+    "error": "ValueError('posterior draw outside prior')"
+  },
+  {
+    "index": 20,
+    "error": "ValueError('posterior draw outside prior')"
+  },
+  {
+    "index": 23,
+    "error": "ValueError('posterior draw outside prior')"
+  },
+  {
+    "index": 25,
+    "error": "ValueError('posterior draw outside prior')"
+  },
+  {
+    "index": 26,
+    "error": "ValueError('posterior draw outside prior')"
+  },
+  {
+    "index": 28,
+    "error": "ValueError('posterior draw outside prior')"
+  },
+  {
+    "index": 30,
+    "error": "ValueError('posterior draw outside prior')"
+  },
+  {
+    "index": 31,
+    "error": "ValueError('posterior draw outside prior')"
+  },
+  {
+    "index": 32,
+    "error": "ValueError('posterior draw outside prior')"
+  },
+  {
+    "index": 33,
+    "error": "ValueError('posterior draw outside prior')"
+  },
+  {
+    "index": 35,
+    "error": "ValueError('posterior draw outside prior')"
+  },
+  {
+    "index": 36,
+    "error": "ValueError('posterior draw outside prior')"
+  },
+  {
+    "index": 37,
+    "error": "ValueError('posterior draw outside prior')"
+  },
+  {
+    "index": 39,
+    "error": "ValueError('posterior draw outside prior')"
+  },
+  {
+    "index": 40,
+    "error": "ValueError('posterior draw outside prior')"
+  },
+  {
+    "index": 41,
+    "error": "ValueError('posterior draw outside prior')"
+  },
+  {
+    "index": 42,
+    "error": "ValueError('posterior draw outside prior')"
+  },
+  {
+    "index": 43,
+    "error": "ValueError('posterior draw outside prior')"
+  },
+  {
+    "index": 44,
+    "error": "ValueError('posterior draw outside prior')"
+  },
+  {
+    "index": 47,
+    "error": "ValueError('posterior draw outside prior')"
+  },
+  {
+    "index": 50,
+    "error": "ValueError('posterior draw outside prior')"
+  },
+  {
+    "index": 52,
+    "error": "ValueError('posterior draw outside prior')"
+  },
+  {
+    "index": 53,
+    "error": "ValueError('posterior draw outside prior')"
+  },
+  {
+    "index": 54,
+    "error": "ValueError('posterior draw outside prior')"
+  },
+  {
+    "index": 55,
+    "error": "ValueError('posterior draw outside prior')"
+  },
+  {
+    "index": 56,
+    "error": "ValueError('posterior draw outside prior')"
+  },
+  {
+    "index": 57,
+    "error": "ValueError('posterior draw outside prior')"
+  },
+  {
+    "index": 58,
+    "error": "ValueError('posterior draw outside prior')"
+  },
+  {
+    "index": 59,
+    "error": "ValueError('posterior draw outside prior')"
+  },
+  {
+    "index": 60,
+    "error": "ValueError('posterior draw outside prior')"
+  },
+  {
+    "index": 61,
+    "error": "ValueError('posterior draw outside prior')"
+  },
+  {
+    "index": 62,
+    "error": "ValueError('posterior draw outside prior')"
+  },
+  {
+    "index": 63,
+    "error": "ValueError('posterior draw outside prior')"
+  },
+  {
+    "index": 64,
+    "error": "ValueError('posterior draw outside prior')"
+  },
+  {
+    "index": 65,
+    "error": "ValueError('posterior draw outside prior')"
+  },
+  {
+    "index": 66,
+    "error": "ValueError('posterior draw outside prior')"
+  },
+  {
+    "index": 67,
+    "error": "ValueError('posterior draw outside prior')"
+  },
+  {
+    "index": 69,
+    "error": "ValueError('posterior draw outside prior')"
+  },
+  {
+    "index": 70,
+    "error": "ValueError('posterior draw outside prior')"
+  },
+  {
+    "index": 71,
+    "error": "ValueError('posterior draw outside prior')"
+  },
+  {
+    "index": 72,
+    "error": "ValueError('posterior draw outside prior')"
+  },
+  {
+    "index": 74,
+    "error": "ValueError('posterior draw outside prior')"
+  },
+  {
+    "index": 75,
+    "error": "ValueError('posterior draw outside prior')"
+  },
+  {
+    "index": 76,
+    "error": "ValueError('posterior draw outside prior')"
+  },
+  {
+    "index": 78,
+    "error": "ValueError('posterior draw outside prior')"
+  },
+  {
+    "index": 79,
+    "error": "ValueError('posterior draw outside prior')"
+  },
+  {
+    "index": 80,
+    "error": "ValueError('posterior draw outside prior')"
+  },
+  {
+    "index": 81,
+    "error": "ValueError('posterior draw outside prior')"
+  },
+  {
+    "index": 82,
+    "error": "ValueError('posterior draw outside prior')"
+  },
+  {
+    "index": 83,
+    "error": "ValueError('posterior draw outside prior')"
+  },
+  {
+    "index": 85,
+    "error": "ValueError('posterior draw outside prior')"
+  },
+  {
+    "index": 89,
+    "error": "ValueError('posterior draw outside prior')"
+  },
+  {
+    "index": 90,
+    "error": "ValueError('posterior draw outside prior')"
+  },
+  {
+    "index": 91,
+    "error": "ValueError('posterior draw outside prior')"
+  },
+  {
+    "index": 92,
+    "error": "ValueError('posterior draw outside prior')"
+  },
+  {
+    "index": 93,
+    "error": "ValueError('posterior draw outside prior')"
+  },
+  {
+    "index": 95,
+    "error": "ValueError('posterior draw outside prior')"
+  },
+  {
+    "index": 96,
+    "error": "ValueError('posterior draw outside prior')"
+  },
+  {
+    "index": 97,
+    "error": "ValueError('posterior draw outside prior')"
+  },
+  {
+    "index": 98,
+    "error": "ValueError('posterior draw outside prior')"
+  },
+  {
+    "index": 100,
+    "error": "ValueError('posterior draw outside prior')"
+  },
+  {
+    "index": 103,
+    "error": "ValueError('posterior draw outside prior')"
+  },
+  {
+    "index": 104,
+    "error": "ValueError('posterior draw outside prior')"
+  },
+  {
+    "index": 105,
+    "error": "ValueError('posterior draw outside prior')"
+  },
+  {
+    "index": 109,
+    "error": "ValueError('posterior draw outside prior')"
+  },
+  {
+    "index": 110,
+    "error": "ValueError('posterior draw outside prior')"
+  },
+  {
+    "index": 111,
+    "error": "ValueError('posterior draw outside prior')"
+  },
+  {
+    "index": 113,
+    "error": "ValueError('posterior draw outside prior')"
+  },
+  {
+    "index": 114,
+    "error": "ValueError('posterior draw outside prior')"
+  },
+  {
+    "index": 115,
+    "error": "ValueError('posterior draw outside prior')"
+  },
+  {
+    "index": 116,
+    "error": "ValueError('posterior draw outside prior')"
+  },
+  {
+    "index": 117,
+    "error": "ValueError('posterior draw outside prior')"
+  },
+  {
+    "index": 118,
+    "error": "ValueError('posterior draw outside prior')"
+  },
+  {
+    "index": 120,
+    "error": "ValueError('posterior draw outside prior')"
+  },
+  {
+    "index": 123,
+    "error": "ValueError('posterior draw outside prior')"
+  },
+  {
+    "index": 125,
+    "error": "ValueError('posterior draw outside prior')"
+  },
+  {
+    "index": 126,
+    "error": "ValueError('posterior draw outside prior')"
+  },
+  {
+    "index": 127,
+    "error": "ValueError('posterior draw outside prior')"
+  }
+]

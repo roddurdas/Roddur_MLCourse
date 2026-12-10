@@ -1,0 +1,117 @@
+{
+  "n_runs": 3,
+  "seeds": [
+    42,
+    43,
+    44
+  ],
+  "all_declared_gates_passed": true,
+  "n_test_cases_pooled": 4500,
+  "n_posterior_draws_per_case": 512,
+  "per_run": [
+    {
+      "directory": "/home/roddur/mlwork1/coupled_retrieval/artifacts/poc_noleak_seed42",
+      "seed": 42,
+      "dataset_sha256": "8d986b4016afde9463c051ae06d134398dc8f966387d9da796823f3c26ec13d6",
+      "git_commit": "592b54725d6e369a1e96dc32168f172919c75a42",
+      "passed": true,
+      "maximum_coverage_error": 0.016000000000000014,
+      "mae_improvement_fraction": [
+        0.26913723095255293,
+        0.2918059798453475
+      ],
+      "contraction": [
+        0.16422491130672134,
+        0.18666504780198856
+      ],
+      "sbc_ecdf_deviation": [
+        0.02457929811407583,
+        0.026771907745023804
+      ],
+      "sbc_dkw_95_bound": 0.03506603035281646,
+      "n_test_cases": 1500,
+      "n_posterior_draws": 512
+    },
+    {
+      "directory": "/home/roddur/mlwork1/coupled_retrieval/artifacts/poc_noleak_seed43",
+      "seed": 43,
+      "dataset_sha256": "ef69964dd562bf8dd187dbcf1c17c10577fbdef1b84c408bb00291947212dbc5",
+      "git_commit": "592b54725d6e369a1e96dc32168f172919c75a42",
+      "passed": true,
+      "maximum_coverage_error": 0.03400000000000003,
+      "mae_improvement_fraction": [
+        0.25282101293627635,
+        0.2365169197119169
+      ],
+      "contraction": [
+        0.13018507956864356,
+        0.16415950931123435
+      ],
+      "sbc_ecdf_deviation": [
+        0.02563732357304238,
+        0.03972192954177767
+      ],
+      "sbc_dkw_95_bound": 0.03506603035281646,
+      "n_test_cases": 1500,
+      "n_posterior_draws": 512
+    },
+    {
+      "directory": "/home/roddur/mlwork1/coupled_retrieval/artifacts/poc_noleak_seed44",
+      "seed": 44,
+      "dataset_sha256": "7aaad0e6a771184a1f1b88fed95b3debc1e7d45fe9acda7719b66eab737ae9ba",
+      "git_commit": "592b54725d6e369a1e96dc32168f172919c75a42",
+      "passed": true,
+      "maximum_coverage_error": 0.02199999999999991,
+      "mae_improvement_fraction": [
+        0.2453772974588202,
+        0.28868681296382437
+      ],
+      "contraction": [
+        0.19701648164964858,
+        0.1248847311207314
+      ],
+      "sbc_ecdf_deviation": [
+        0.043317438863791635,
+        0.029733541795172735
+      ],
+      "sbc_dkw_95_bound": 0.03506603035281646,
+      "n_test_cases": 1500,
+      "n_posterior_draws": 512
+    }
+  ],
+  "pooled": {
+    "coverage": {
+      "0.50": [
+        0.4931111111111111,
+        0.49666666666666665
+      ],
+      "0.68": [
+        0.6782222222222222,
+        0.6813333333333333
+      ],
+      "0.90": [
+        0.9026666666666666,
+        0.8886666666666667
+      ],
+      "0.95": [
+        0.9531111111111111,
+        0.9406666666666667
+      ]
+    },
+    "maximum_coverage_error": 0.011333333333333306,
+    "sbc_ecdf_deviation": [
+      0.018202773196907995,
+      0.026507520063277
+    ],
+    "sbc_dkw_95_bound": 0.020245382063610172,
+    "sbc_within_marginal_dkw_95": [
+      true,
+      false
+    ],
+    "sbc_ks_pvalues_diagnostic_only": [
+      0.10013308828993883,
+      0.003520891785013929
+    ]
+  },
+  "interpretation": "Pooling dependent model fits is a robustness summary, not a single SBC experiment and not evidence of astrophysical validity. A KS p-value is diagnostic only; exact-likelihood and joint calibration comparisons remain required."
+}

@@ -1,0 +1,18 @@
+{
+  "completed": {
+    "control2": 14000,
+    "control3": 14000,
+    "full_fresh": 3000,
+    "grid2": 16641,
+    "grid3": 18513
+  },
+  "elapsed_seconds": 9481.749965756026,
+  "total": {
+    "control2": 14000,
+    "control3": 14000,
+    "full_fresh": 3000,
+    "grid2": 16641,
+    "grid3": 18513
+  },
+  "workers": 8
+}

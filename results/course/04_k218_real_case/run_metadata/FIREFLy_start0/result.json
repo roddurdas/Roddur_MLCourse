@@ -1,0 +1,55 @@
+{
+  "active_bins": 214,
+  "boundary_parameters": [
+    "Teq_parameter_K",
+    "log10_H2O_over_H2He"
+  ],
+  "calls": 112,
+  "chi2_per_bin": 1.0042710355898277,
+  "interpretation": "Local profiled fit; no posterior, uncertainty interval, evidence, or detection significance.",
+  "invalid_calls": 0,
+  "log10_CH4_VMR": -1.2259333892531716,
+  "log10_CO2_VMR": -1.6631169945344069,
+  "log10_H2O_VMR": -6.02286540200676,
+  "name": "FIREFLy_start0",
+  "objective": 216.322186631679,
+  "offsets_ppm": [
+    32.00893575047729,
+    49.788234856362635
+  ],
+  "optimality": 2.4400576638277403,
+  "optimizer_message": "`xtol` termination condition is satisfied.",
+  "optimizer_status": 3,
+  "optimizer_success": true,
+  "parameters": {
+    "R10_earth": 2.5619345981214536,
+    "Teq_parameter_K": 260.42895830193333,
+    "log10_CH4_over_H2He": -1.189129647204963,
+    "log10_CO2_over_H2He": -1.6263132524861983,
+    "log10_H2O_over_H2He": -5.986061659958551,
+    "log10_cloud_bar": -2.0,
+    "mass_earth": 8.74139664911143
+  },
+  "physics": {
+    "max_radius_ratio": 1.04159999812684,
+    "mu": 4.037947141697646,
+    "temperature_max": 504.29264016052673,
+    "temperature_min": 236.84593462384055,
+    "vmr": [
+      0.7809355325464064,
+      0.137812152802307,
+      9.487124458655899e-07,
+      0.02172115954004058,
+      0.05943833163026547,
+      9.187476853487133e-05
+    ]
+  },
+  "rms_ppm": 100.85357608876306,
+  "scipy_nfev": 14,
+  "seconds": 64.36251856503077,
+  "setting": {
+    "data_source": "FIREFLy",
+    "exploratory": true
+  },
+  "spectral_chi2": 214.91400161622312
+}

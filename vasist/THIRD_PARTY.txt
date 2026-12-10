@@ -1,0 +1,7 @@
+Sources and attribution
+
+`upstream/` is a byte-preserved source snapshot (excluding Git metadata) from https://gitlab.uliege.be/francois.rozet/sbi-ear at commit `4660b27e0765a87becc0b2f09d0ad5faa38292cf`, downloaded 2026-11-20. It is licensed under MIT; see `upstream/LICENSE`. New modules adapt its prior, benchmark, atmospheric configuration, architecture and optimizer settings; please credit the original authors.
+
+The supplied paper and rendered pages are local reference materials and excluded from Git by default. Paper copyright and third-party rights are not transferred by this repository's code license. Official opacity and chemistry tables have their own scientific references/terms. Cite the species sources recorded in their HDF5 metadata, petitRADTRANS, and the paper when publishing scientific results.
+
+No trained model, original dataset or MultiNest samples were provided by the downloaded source snapshot. Notebook images are existing authors' outputs, not new local experiment results.

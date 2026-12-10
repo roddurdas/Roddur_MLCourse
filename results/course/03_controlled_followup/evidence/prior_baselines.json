@@ -1,0 +1,303 @@
+{
+  "records": [
+    {
+      "calibration_pass": true,
+      "coverage": {
+        "0.5": [
+          0.49866666666666665,
+          0.492
+        ],
+        "0.68": [
+          0.6766666666666666,
+          0.678
+        ],
+        "0.9": [
+          0.8973333333333333,
+          0.8906666666666667
+        ],
+        "0.95": [
+          0.9453333333333334,
+          0.9413333333333334
+        ]
+      },
+      "dimensions": 2,
+      "interpretation": "Observation-independent exact prior sampler. Calibration alone does not establish useful information. This original full-R10 prior baseline does not apply to the corrected compact full-band prior.",
+      "maximum_coverage_error": 0.009333333333333305,
+      "n_cases": 1500,
+      "n_draws": 512,
+      "problem": "control2",
+      "sbc_exceeds_simultaneous_band": [
+        false,
+        false
+      ],
+      "sbc_ks_deviation": [
+        0.016447754989102448,
+        0.01772757103453204
+      ],
+      "sbc_pvalues": [
+        0.8054165455378393,
+        0.7264376894486002
+      ],
+      "simultaneous_dkw_95": 0.03821878523568343,
+      "tarp_random_point_checks": [
+        {
+          "pvalue": 0.8571390850111051,
+          "statistic": 0.015520390466209899
+        },
+        {
+          "pvalue": 0.13430493039870572,
+          "statistic": 0.029891033805453326
+        },
+        {
+          "pvalue": 0.642940838278643,
+          "statistic": 0.019013407624520418
+        },
+        {
+          "pvalue": 0.20274913378166315,
+          "statistic": 0.027504587990900053
+        },
+        {
+          "pvalue": 0.3655280224637566,
+          "statistic": 0.0236474716055467
+        },
+        {
+          "pvalue": 0.6470339345399558,
+          "statistic": 0.018950754759697208
+        },
+        {
+          "pvalue": 0.850643895054285,
+          "statistic": 0.015643172556670915
+        },
+        {
+          "pvalue": 0.230397337845612,
+          "statistic": 0.026719081173342596
+        }
+      ]
+    },
+    {
+      "calibration_pass": true,
+      "coverage": {
+        "0.5": [
+          0.4806666666666667,
+          0.48,
+          0.4866666666666667
+        ],
+        "0.68": [
+          0.6646666666666666,
+          0.6673333333333333,
+          0.67
+        ],
+        "0.9": [
+          0.888,
+          0.8886666666666667,
+          0.9013333333333333
+        ],
+        "0.95": [
+          0.9386666666666666,
+          0.9433333333333334,
+          0.9486666666666667
+        ]
+      },
+      "dimensions": 3,
+      "interpretation": "Observation-independent exact prior sampler. Calibration alone does not establish useful information. This original full-R10 prior baseline does not apply to the corrected compact full-band prior.",
+      "maximum_coverage_error": 0.020000000000000018,
+      "n_cases": 1500,
+      "n_draws": 512,
+      "problem": "control3",
+      "sbc_exceeds_simultaneous_band": [
+        false,
+        false,
+        false
+      ],
+      "sbc_ks_deviation": [
+        0.013954373001717424,
+        0.015166061323117527,
+        0.018777528725318682
+      ],
+      "sbc_pvalues": [
+        0.9280643697833325,
+        0.8751920435605192,
+        0.6583520637892786
+      ],
+      "simultaneous_dkw_95": 0.03994784826404732,
+      "tarp_random_point_checks": [
+        {
+          "pvalue": 0.6225515482011821,
+          "statistic": 0.019325867441209843
+        },
+        {
+          "pvalue": 0.6885105147147224,
+          "statistic": 0.018315064638540823
+        },
+        {
+          "pvalue": 0.11518721564004109,
+          "statistic": 0.030732641920268644
+        },
+        {
+          "pvalue": 0.147222734615993,
+          "statistic": 0.029376054596175094
+        },
+        {
+          "pvalue": 0.9216801377864444,
+          "statistic": 0.014120952145785681
+        },
+        {
+          "pvalue": 0.45594283319086715,
+          "statistic": 0.0219968595668123
+        },
+        {
+          "pvalue": 0.20532924850091794,
+          "statistic": 0.027427934392407982
+        },
+        {
+          "pvalue": 0.5844106355352192,
+          "statistic": 0.019914258290574693
+        }
+      ]
+    },
+    {
+      "calibration_pass": false,
+      "coverage": {
+        "0.5": [
+          0.496,
+          0.5215,
+          0.478,
+          0.529,
+          0.4985,
+          0.484,
+          0.4905,
+          0.5015,
+          0.4965,
+          0.503,
+          0.498,
+          0.4895
+        ],
+        "0.68": [
+          0.683,
+          0.693,
+          0.6665,
+          0.6965,
+          0.671,
+          0.663,
+          0.681,
+          0.6695,
+          0.6945,
+          0.684,
+          0.682,
+          0.664
+        ],
+        "0.9": [
+          0.9045,
+          0.9035,
+          0.9035,
+          0.9,
+          0.888,
+          0.9,
+          0.9,
+          0.895,
+          0.9095,
+          0.908,
+          0.8915,
+          0.9005
+        ],
+        "0.95": [
+          0.9555,
+          0.9455,
+          0.9515,
+          0.952,
+          0.9415,
+          0.949,
+          0.9435,
+          0.947,
+          0.954,
+          0.944,
+          0.9435,
+          0.948
+        ]
+      },
+      "dimensions": 12,
+      "interpretation": "Observation-independent exact prior sampler. Calibration alone does not establish useful information. This original full-R10 prior baseline does not apply to the corrected compact full-band prior.",
+      "maximum_coverage_error": 0.029000000000000026,
+      "n_cases": 2000,
+      "n_draws": 512,
+      "problem": "full_r10",
+      "sbc_exceeds_simultaneous_band": [
+        false,
+        false,
+        false,
+        true,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false
+      ],
+      "sbc_ks_deviation": [
+        0.01845826619940083,
+        0.025607163476742523,
+        0.03006987491781693,
+        0.040664183549313726,
+        0.014273089327470068,
+        0.01829398060285964,
+        0.010626050203116133,
+        0.022195725236470565,
+        0.024273211613809853,
+        0.017535779814968233,
+        0.014488182670119643,
+        0.01991210825217471
+      ],
+      "sbc_pvalues": [
+        0.49748096997692726,
+        0.1426606216780696,
+        0.05265276433807986,
+        0.0026059048352433277,
+        0.8043039204948659,
+        0.5090685677601615,
+        0.975878623116584,
+        0.27394275915736865,
+        0.18625358377136758,
+        0.5639191212567254,
+        0.7895133295963285,
+        0.4007855247103653
+      ],
+      "simultaneous_dkw_95": 0.03928672200598421,
+      "tarp_random_point_checks": [
+        {
+          "pvalue": 0.9971967484979882,
+          "statistic": 0.008861833451004664
+        },
+        {
+          "pvalue": 0.9980089482475726,
+          "statistic": 0.008657339738985081
+        },
+        {
+          "pvalue": 0.7120904801522498,
+          "statistic": 0.015558583808973292
+        },
+        {
+          "pvalue": 0.656901587589863,
+          "statistic": 0.016293651177004764
+        },
+        {
+          "pvalue": 0.7663144811077343,
+          "statistic": 0.014817086220553832
+        },
+        {
+          "pvalue": 0.09129962973338979,
+          "statistic": 0.02769482091980613
+        },
+        {
+          "pvalue": 0.12812007944799164,
+          "statistic": 0.02612538114119506
+        },
+        {
+          "pvalue": 0.4519436189469006,
+          "statistic": 0.019122159187734855
+        }
+      ]
+    }
+  ]
+}

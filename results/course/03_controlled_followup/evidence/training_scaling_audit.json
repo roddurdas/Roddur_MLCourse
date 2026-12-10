@@ -1,0 +1,26 @@
+{
+  "all_bin_depth_over_one_million_rows": 529,
+  "compact_depth_scale_min_median_max_ppm": [
+    1550.170492095937,
+    1719.1235022177639,
+    1956.040641208854
+  ],
+  "interpretation": "Impossible and near-divergent old-prior atmospheres dominate ordinary standardization. This demonstrates a severe scaling problem but does not isolate the sole cause of earlier neural failures.",
+  "mean_depth_over_one_million_ppm": 478,
+  "mean_depth_quantiles_ppm": [
+    537.0736029830758,
+    2877.0168120053922,
+    7037.521423999817,
+    12116391.766843919,
+    191852802.0963414,
+    2017634822.9606855
+  ],
+  "original_depth_scale_min_median_max_ppm": [
+    22492753.480484027,
+    28223655.58429009,
+    56277412.45786973
+  ],
+  "training_only": true,
+  "compact_scale_verified_from": "runs/full_band_flat_bulk_seed42/best_model.pt, before fresh posterior evaluation; both scale summaries include the declared training spectral noise",
+  "training_rows": 20000
+}

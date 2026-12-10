@@ -1,0 +1,70 @@
+{
+  "records": [
+    {
+      "case": 0,
+      "known_truth_noise_chi_square": 116.01585080013692,
+      "known_truth_noise_tail": 0.1305735714945205,
+      "observed_bins_in_95_predictive_interval": 0.95,
+      "posterior_draws": 128,
+      "problem": "control2",
+      "row": 12500,
+      "scope": "Native pRT, selected three-seed ensemble; all unknown control parameters sampled, other nuisance values known by experimental design",
+      "spectral_predictive_tail": 0.1484375
+    },
+    {
+      "case": 1,
+      "known_truth_noise_chi_square": 124.65166694019072,
+      "known_truth_noise_tail": 0.04807798964213016,
+      "observed_bins_in_95_predictive_interval": 0.92,
+      "posterior_draws": 128,
+      "problem": "control2",
+      "row": 12501,
+      "scope": "Native pRT, selected three-seed ensemble; all unknown control parameters sampled, other nuisance values known by experimental design",
+      "spectral_predictive_tail": 0.0859375
+    },
+    {
+      "case": 2,
+      "known_truth_noise_chi_square": 92.74660921621427,
+      "known_truth_noise_tail": 0.6838142874521065,
+      "observed_bins_in_95_predictive_interval": 0.93,
+      "posterior_draws": 128,
+      "problem": "control2",
+      "row": 12502,
+      "scope": "Native pRT, selected three-seed ensemble; all unknown control parameters sampled, other nuisance values known by experimental design",
+      "spectral_predictive_tail": 0.6796875
+    },
+    {
+      "case": 0,
+      "known_truth_noise_chi_square": 86.51615031024193,
+      "known_truth_noise_tail": 0.8295311706358667,
+      "observed_bins_in_95_predictive_interval": 0.96,
+      "posterior_draws": 128,
+      "problem": "control3",
+      "row": 12500,
+      "scope": "Native pRT, selected three-seed ensemble; all unknown control parameters sampled, other nuisance values known by experimental design",
+      "spectral_predictive_tail": 0.7265625
+    },
+    {
+      "case": 1,
+      "known_truth_noise_chi_square": 102.48037474926309,
+      "known_truth_noise_tail": 0.4125361109769152,
+      "observed_bins_in_95_predictive_interval": 0.95,
+      "posterior_draws": 128,
+      "problem": "control3",
+      "row": 12501,
+      "scope": "Native pRT, selected three-seed ensemble; all unknown control parameters sampled, other nuisance values known by experimental design",
+      "spectral_predictive_tail": 0.515625
+    },
+    {
+      "case": 2,
+      "known_truth_noise_chi_square": 81.6548286833714,
+      "known_truth_noise_tail": 0.9096081517568585,
+      "observed_bins_in_95_predictive_interval": 0.96,
+      "posterior_draws": 128,
+      "problem": "control3",
+      "row": 12502,
+      "scope": "Native pRT, selected three-seed ensemble; all unknown control parameters sampled, other nuisance values known by experimental design",
+      "spectral_predictive_tail": 0.859375
+    }
+  ]
+}

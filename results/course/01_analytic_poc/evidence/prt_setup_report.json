@@ -1,0 +1,156 @@
+{
+  "verified_at_utc": "2026-10-04T14:55:36.941859+00:00",
+  "status": "REAL_PRT_FORWARD_DEMONSTRATION_PASSED",
+  "packages": {
+    "petitRADTRANS": "3.4.0",
+    "numpy": "2.5.2",
+    "mpi4py": "4.1.2"
+  },
+  "mpi_library": "Open MPI v5.0.10, package: Open MPI conda@9ee00b64ad27 Distribution, ident: 5.0.10, repo rev: v5.0.10, Feb 23, 2026\u0000",
+  "line_species": [
+    "1H2-16O__HITEMP.R1000_0.1-250mu",
+    "12C-16O2__UCL-4000.R1000_0.3-50mu",
+    "12C-1H4__YT34to10.R1000_0.3-50mu"
+  ],
+  "gas_continuum_contributors": [
+    "H2--H2-NatAbund__BoRi.R831_0.6-250mu",
+    "H2--He-NatAbund__BoRi.DeltaWavenumber2_0.5-500mu"
+  ],
+  "rayleigh_species": [
+    "H2",
+    "He"
+  ],
+  "n_pressure_layers": 100,
+  "pressure_range_bar": [
+    1e-06,
+    100
+  ],
+  "requested_wavelength_range_um": [
+    0.6,
+    5.3
+  ],
+  "wavelength_range_um": [
+    0.6000297520447171,
+    5.2974414656120095
+  ],
+  "line_opacity_mode": "c-k",
+  "opacity_resolving_power": 1000,
+  "planet_mass_earth": 5,
+  "reference_radius_earth": 2.5,
+  "stellar_radius_solar": 0.45,
+  "reference_pressure_bar": 10,
+  "gravity_cm_s2": 783.8718506935572,
+  "setup_seconds": 80.2001764010638,
+  "guillot_max_abs_difference_k": 1.1368683772161603e-13,
+  "finite_spectra": true,
+  "water_cloud_temperature_responses_detected": true,
+  "scenarios": [
+    {
+      "label": "water_1e-6",
+      "h2o_vmr": 1e-06,
+      "co2_vmr": 0.0001,
+      "ch4_vmr": 1e-05,
+      "equilibrium_temperature_k": 600,
+      "cloud_top_pressure_bar": null,
+      "mean_molar_mass_g_mol": 2.3182108482787,
+      "vmr_sum": 0.9999999999999999,
+      "mass_fraction_sum": 1.0,
+      "seconds": 0.6711858855560422,
+      "min_depth_ppm": 2846.082487477547,
+      "max_depth_ppm": 4099.271740773463,
+      "n_wavelengths": 2179
+    },
+    {
+      "label": "water_1e-4",
+      "h2o_vmr": 0.0001,
+      "co2_vmr": 0.0001,
+      "ch4_vmr": 1e-05,
+      "equilibrium_temperature_k": 600,
+      "cloud_top_pressure_bar": null,
+      "mean_molar_mass_g_mol": 2.3197652860570006,
+      "vmr_sum": 0.9999999999999999,
+      "mass_fraction_sum": 0.9999999999999999,
+      "seconds": 0.6457734042778611,
+      "min_depth_ppm": 2871.5271114448483,
+      "max_depth_ppm": 4098.1280705798135,
+      "n_wavelengths": 2179
+    },
+    {
+      "label": "water_1e-2",
+      "h2o_vmr": 0.01,
+      "co2_vmr": 0.0001,
+      "ch4_vmr": 1e-05,
+      "equilibrium_temperature_k": 600,
+      "cloud_top_pressure_bar": null,
+      "mean_molar_mass_g_mol": 2.4752090638870006,
+      "vmr_sum": 1.0,
+      "mass_fraction_sum": 0.9999999999999999,
+      "seconds": 0.6422784170135856,
+      "min_depth_ppm": 2913.8616953111346,
+      "max_depth_ppm": 3983.077709689032,
+      "n_wavelengths": 2179
+    },
+    {
+      "label": "cloud_1e-3bar",
+      "h2o_vmr": 0.0001,
+      "co2_vmr": 0.0001,
+      "ch4_vmr": 1e-05,
+      "equilibrium_temperature_k": 600,
+      "cloud_top_pressure_bar": 0.001,
+      "mean_molar_mass_g_mol": 2.3197652860570006,
+      "vmr_sum": 0.9999999999999999,
+      "mass_fraction_sum": 0.9999999999999999,
+      "seconds": 0.6458773035556078,
+      "min_depth_ppm": 3645.770096100968,
+      "max_depth_ppm": 4111.1168521486,
+      "n_wavelengths": 2179
+    },
+    {
+      "label": "warmer_800K",
+      "h2o_vmr": 0.0001,
+      "co2_vmr": 0.0001,
+      "ch4_vmr": 1e-05,
+      "equilibrium_temperature_k": 800,
+      "cloud_top_pressure_bar": null,
+      "mean_molar_mass_g_mol": 2.3197652860570006,
+      "vmr_sum": 0.9999999999999999,
+      "mass_fraction_sum": 0.9999999999999999,
+      "seconds": 0.6311473147943616,
+      "min_depth_ppm": 2981.603082751848,
+      "max_depth_ppm": 5304.8975895060175,
+      "n_wavelengths": 2179
+    }
+  ],
+  "opacity_files": [
+    {
+      "file": "input_data/opacities/continuum/collision_induced_absorptions/H2--H2/H2--H2-NatAbund/H2--H2-NatAbund__BoRi.R831_0.6-250mu.ciatable.petitRADTRANS.h5",
+      "bytes": 1250600,
+      "sha256": "3aeda771b86c1950dd3326c10f3cf35a38f29e231bfbab706cc3815a780b856b"
+    },
+    {
+      "file": "input_data/opacities/continuum/collision_induced_absorptions/H2--He/H2--He-NatAbund/H2--He-NatAbund__BoRi.DeltaWavenumber2_0.5-500mu.ciatable.petitRADTRANS.h5",
+      "bytes": 3930600,
+      "sha256": "221ca62f9008db97f4bb693d03407e5c9da234a848615b640807a073bdefa89d"
+    },
+    {
+      "file": "input_data/opacities/lines/correlated_k/CH4/12C-1H4/12C-1H4__YT34to10.R1000_0.3-50mu.ktable.petitRADTRANS.h5",
+      "bytes": 388998528,
+      "sha256": "5bfcfd23b94cb961f8ffd609a6c06f0508c6a1940e001787426da2914ec246d6"
+    },
+    {
+      "file": "input_data/opacities/lines/correlated_k/CO2/12C-16O2/12C-16O2__UCL-4000.R1000_0.3-50mu.ktable.petitRADTRANS.h5",
+      "bytes": 388998528,
+      "sha256": "88f93904d3fd1fd4af4f6e5848371a850d212196f3ac0f550e06553f5970786d"
+    },
+    {
+      "file": "input_data/opacities/lines/correlated_k/H2O/1H2-16O/1H2-16O__HITEMP.R1000_0.1-250mu.ktable.petitRADTRANS.h5",
+      "bytes": 128730792,
+      "sha256": "ab11eb27fedb2bf98b6f3964f58743a907735e47fa7b1a69c00e54925a2b95cc"
+    }
+  ],
+  "sources": [
+    "https://petitradtrans.readthedocs.io/en/latest/content/notebooks/getting_started.html",
+    "https://keeper.mpdl.mpg.de/d/ccf25082fda448c8a0d0/"
+  ],
+  "scope": "Five synthetic atmosphere-only forward spectra. No interior coupling, instrument-bin integration, observational fit, full NPE training, or astrophysical inference is claimed."
+}

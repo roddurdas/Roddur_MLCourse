@@ -1,0 +1,20 @@
+{
+  "multinest": "3.10",
+  "mpi": "MPICH 4.3.2",
+  "mpi4py_abi": "mpich",
+  "validation_ranks": 2,
+  "files": [
+    {
+      "path": "/home/roddur/miniconda3/envs/final_sansar/lib/libmultinest.so",
+      "sha256": "e6ba08160386a5739ed3067120c36b3ff8526b3275e8e992a5c6223871f0c47f"
+    },
+    {
+      "path": "/home/roddur/miniconda3/envs/final_sansar/lib/libmultinest_mpi.so",
+      "sha256": "165976c6971e4e4b7fa9d572b960852550aeb126f355adaa6c7991c14d47424a"
+    },
+    {
+      "path": "/home/roddur/miniconda3/envs/final_sansar/lib/libmpi.so.12",
+      "sha256": "6512c7d47d637b0290af1f35fa48f611d586beb5bbc40f868eb8dc1b01aa8d20"
+    }
+  ]
+}

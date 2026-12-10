@@ -1,0 +1,6 @@
+{
+  "last_epoch": 31,
+  "best_validation_nll": 20.80755615234375,
+  "checkpoint_sha256": "7906615d83bf8a78be78900ee20b5d61c504ceb949662fd71727beb477b8a0f4",
+  "status": "trained; accuracy requires independent evaluation"
+}

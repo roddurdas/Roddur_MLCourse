@@ -1,0 +1,20 @@
+{
+  "best_epoch": 25,
+  "checkpoint_sha256": "3565dca6b6d23f9d6782f7d8ec0f1d6a1c19f60b747ef3014b19bbbe113b80d1",
+  "dimensions": 12,
+  "encoder": "cnn",
+  "epochs": 50,
+  "final_test_evaluated": false,
+  "mode": "joint",
+  "name": "full_r10_cnn_joint_seed44",
+  "parameters": 432304,
+  "problem": "full_r10",
+  "seconds": 343.55667800304946,
+  "seed": 44,
+  "torch_version": "2.13.0+cu126",
+  "training_device": "cuda",
+  "training_rows": 20000,
+  "validation_nll": 14.792592086474102,
+  "validation_rows": 3000,
+  "validation_unit_nll": -2.04887066599046
+}

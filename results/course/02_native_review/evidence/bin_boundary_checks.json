@@ -1,0 +1,45 @@
+{
+  "caveat": "Top-hat bins and flat stellar flux. The surrogate-to-10-bar identification remains approximate; numerical consistency does not validate an EOS.",
+  "matrix_row_sum_error": 2.220446049250313e-16,
+  "maximum_center_vs_integrated_ppm": 166.1421411431129,
+  "opacity_temperature_support": [
+    {
+      "file": "/home/roddur/mlwork1/midway_presentation_2026-10-05/input_data/opacities/lines/correlated_k/CH4/12C-1H4/12C-1H4__YT34to10.R1000_0.3-50mu.ktable.petitRADTRANS.h5",
+      "rows_with_layers_outside_table": 0,
+      "temperature_max": 3400.0,
+      "temperature_min": 100.0
+    },
+    {
+      "file": "/home/roddur/mlwork1/midway_presentation_2026-10-05/input_data/opacities/lines/correlated_k/H2O/1H2-16O/1H2-16O__HITEMP.R1000_0.1-250mu.ktable.petitRADTRANS.h5",
+      "rows_with_layers_outside_table": 0,
+      "temperature_max": 2995.0,
+      "temperature_min": 81.14113604736988
+    },
+    {
+      "file": "/home/roddur/mlwork1/midway_presentation_2026-10-05/input_data/opacities/lines/correlated_k/CO2/12C-16O2/12C-16O2__UCL-4000.R1000_0.3-50mu.ktable.petitRADTRANS.h5",
+      "rows_with_layers_outside_table": 0,
+      "temperature_max": 3400.0,
+      "temperature_min": 100.0
+    },
+    {
+      "file": "/home/roddur/mlwork1/midway_presentation_2026-10-05/input_data/opacities/continuum/collision_induced_absorptions/H2--He/H2--He-NatAbund/H2--He-NatAbund__BoRi.DeltaWavenumber2_0.5-500mu.ciatable.petitRADTRANS.h5",
+      "rows_with_layers_outside_table": 545,
+      "temperature_max": 9500.0,
+      "temperature_min": 200.0
+    },
+    {
+      "file": "/home/roddur/mlwork1/midway_presentation_2026-10-05/input_data/opacities/continuum/collision_induced_absorptions/H2--H2/H2--H2-NatAbund/H2--H2-NatAbund__BoRi.R831_0.6-250mu.ciatable.petitRADTRANS.h5",
+      "rows_with_layers_outside_table": 0,
+      "temperature_max": 3000.0,
+      "temperature_min": 100.0
+    }
+  ],
+  "public_bins": 167,
+  "reference_pressure_bar": 10.0,
+  "rms_center_vs_integrated_ppm": 30.739143771218057,
+  "same_interior_radius_passed_to_spectrum": true,
+  "selected_radius_range": [
+    1.0927023550338058,
+    3.4999694052625134
+  ]
+}

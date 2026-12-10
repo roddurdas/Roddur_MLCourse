@@ -1,0 +1,12 @@
+{
+  "purpose": "Engineering timing only; not a scientific comparison or an extra fitted model",
+  "checkpoint": "runs/prt_flow_joint_n20000_seed42/best_model.pt",
+  "numerical_threads": 1,
+  "draws_per_case": 512,
+  "timings": [
+    {"cases": 1, "seconds": 1.9076080969534814},
+    {"cases": 8, "seconds": 4.501763720007148},
+    {"cases": 64, "seconds": 39.06819060299313}
+  ],
+  "inference": "The recorded study retained batches of 64 and its original 512-draw budget. No fitted weights or sampling budget were changed after this timing check."
+}

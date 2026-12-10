@@ -1,0 +1,20 @@
+{
+  "best_epoch": 35,
+  "checkpoint_sha256": "aa7974f7baaaf63500d13c11977e8e685ce7b4211f1c84101c44f7ff69e39915",
+  "dimensions": 2,
+  "encoder": "flat",
+  "epochs": 60,
+  "final_test_evaluated": false,
+  "mode": "joint",
+  "name": "control2_flat_joint_seed43",
+  "parameters": 265236,
+  "problem": "control2",
+  "seconds": 285.11927270697197,
+  "seed": 43,
+  "torch_version": "2.13.0+cu126",
+  "training_device": "cuda",
+  "training_rows": 10000,
+  "validation_nll": -1.5565584381421407,
+  "validation_rows": 1500,
+  "validation_unit_nll": -4.424689042022222
+}

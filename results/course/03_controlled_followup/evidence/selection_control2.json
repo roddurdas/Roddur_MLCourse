@@ -1,0 +1,34 @@
+{
+  "candidates": [
+    {
+      "encoder": "cnn",
+      "mean_validation_nll": -1.2597990244759452,
+      "seeds": [
+        42,
+        43,
+        44
+      ]
+    },
+    {
+      "encoder": "flat",
+      "mean_validation_nll": -1.5568084966341653,
+      "seeds": [
+        42,
+        43,
+        44
+      ]
+    },
+    {
+      "encoder": "shape",
+      "mean_validation_nll": -1.1729485465685527,
+      "seeds": [
+        42,
+        43,
+        44
+      ]
+    }
+  ],
+  "problem": "control2",
+  "rule": "Lowest mean validation NLL across all three seeds, before opening fresh final tests",
+  "selected_encoder": "flat"
+}

@@ -1,0 +1,221 @@
+{
+  "active": [],
+  "cpu_ids": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9
+  ],
+  "elapsed_seconds": 2252.0621887769667,
+  "evaluated": 33,
+  "expected_fits": 33,
+  "failures": [],
+  "finished": [
+    {
+      "name": "full_band_flat_bulk_seed42",
+      "phase": "training",
+      "returncode": 0
+    },
+    {
+      "name": "full_band_flat_bulk_seed43",
+      "phase": "training",
+      "returncode": 0
+    },
+    {
+      "name": "full_band_flat_bulk_seed44",
+      "phase": "training",
+      "returncode": 0
+    },
+    {
+      "name": "full_band_flat_joint_seed42",
+      "phase": "training",
+      "returncode": 0
+    },
+    {
+      "name": "full_band_flat_joint_seed43",
+      "phase": "training",
+      "returncode": 0
+    },
+    {
+      "name": "full_band_flat_joint_seed44",
+      "phase": "training",
+      "returncode": 0
+    },
+    {
+      "name": "control2_cnn_joint_seed42",
+      "phase": "final_evaluation",
+      "returncode": 0
+    },
+    {
+      "name": "control2_cnn_joint_seed43",
+      "phase": "final_evaluation",
+      "returncode": 0
+    },
+    {
+      "name": "control2_cnn_joint_seed44",
+      "phase": "final_evaluation",
+      "returncode": 0
+    },
+    {
+      "name": "control2_flat_joint_seed42",
+      "phase": "final_evaluation",
+      "returncode": 0
+    },
+    {
+      "name": "control2_flat_joint_seed44",
+      "phase": "final_evaluation",
+      "returncode": 0
+    },
+    {
+      "name": "control2_flat_joint_seed43",
+      "phase": "final_evaluation",
+      "returncode": 0
+    },
+    {
+      "name": "control2_shape_joint_seed42",
+      "phase": "final_evaluation",
+      "returncode": 0
+    },
+    {
+      "name": "control2_shape_joint_seed43",
+      "phase": "final_evaluation",
+      "returncode": 0
+    },
+    {
+      "name": "control2_shape_joint_seed44",
+      "phase": "final_evaluation",
+      "returncode": 0
+    },
+    {
+      "name": "control3_cnn_joint_seed42",
+      "phase": "final_evaluation",
+      "returncode": 0
+    },
+    {
+      "name": "control3_cnn_joint_seed43",
+      "phase": "final_evaluation",
+      "returncode": 0
+    },
+    {
+      "name": "control3_cnn_joint_seed44",
+      "phase": "final_evaluation",
+      "returncode": 0
+    },
+    {
+      "name": "control3_flat_joint_seed42",
+      "phase": "final_evaluation",
+      "returncode": 0
+    },
+    {
+      "name": "control3_flat_joint_seed43",
+      "phase": "final_evaluation",
+      "returncode": 0
+    },
+    {
+      "name": "control3_flat_joint_seed44",
+      "phase": "final_evaluation",
+      "returncode": 0
+    },
+    {
+      "name": "control3_shape_joint_seed42",
+      "phase": "final_evaluation",
+      "returncode": 0
+    },
+    {
+      "name": "control3_shape_joint_seed43",
+      "phase": "final_evaluation",
+      "returncode": 0
+    },
+    {
+      "name": "control3_shape_joint_seed44",
+      "phase": "final_evaluation",
+      "returncode": 0
+    },
+    {
+      "name": "full_r10_cnn_joint_seed42",
+      "phase": "final_evaluation",
+      "returncode": 0
+    },
+    {
+      "name": "full_r10_cnn_joint_seed43",
+      "phase": "final_evaluation",
+      "returncode": 0
+    },
+    {
+      "name": "full_r10_cnn_joint_seed44",
+      "phase": "final_evaluation",
+      "returncode": 0
+    },
+    {
+      "name": "full_r10_flat_joint_seed42",
+      "phase": "final_evaluation",
+      "returncode": 0
+    },
+    {
+      "name": "full_r10_flat_joint_seed43",
+      "phase": "final_evaluation",
+      "returncode": 0
+    },
+    {
+      "name": "full_r10_flat_joint_seed44",
+      "phase": "final_evaluation",
+      "returncode": 0
+    },
+    {
+      "name": "full_r10_shape_joint_seed42",
+      "phase": "final_evaluation",
+      "returncode": 0
+    },
+    {
+      "name": "full_r10_shape_joint_seed43",
+      "phase": "final_evaluation",
+      "returncode": 0
+    },
+    {
+      "name": "full_r10_shape_joint_seed44",
+      "phase": "final_evaluation",
+      "returncode": 0
+    },
+    {
+      "name": "full_band_flat_bulk_seed42",
+      "phase": "final_evaluation",
+      "returncode": 0
+    },
+    {
+      "name": "full_band_flat_bulk_seed43",
+      "phase": "final_evaluation",
+      "returncode": 0
+    },
+    {
+      "name": "full_band_flat_bulk_seed44",
+      "phase": "final_evaluation",
+      "returncode": 0
+    },
+    {
+      "name": "full_band_flat_joint_seed42",
+      "phase": "final_evaluation",
+      "returncode": 0
+    },
+    {
+      "name": "full_band_flat_joint_seed43",
+      "phase": "final_evaluation",
+      "returncode": 0
+    },
+    {
+      "name": "full_band_flat_joint_seed44",
+      "phase": "final_evaluation",
+      "returncode": 0
+    }
+  ],
+  "generation_active": false,
+  "generation_complete": true,
+  "generation_pid": 179822,
+  "phase": "complete",
+  "trained": 33
+}

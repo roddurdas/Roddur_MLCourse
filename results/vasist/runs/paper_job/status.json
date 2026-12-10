@@ -1,0 +1,124 @@
+{
+  "profile": "paper",
+  "pid": 2680442,
+  "started_utc": "2026-11-19T22:04:53.632049+00:00",
+  "status": "stopped_for_submission",
+  "history": [
+    {
+      "stage": "prepare",
+      "command": [
+        "/home/roddur/mlwork1/Vasist/.venv/bin/python",
+        "-m",
+        "vasist.cli",
+        "prepare"
+      ],
+      "started_utc": "2026-11-19T22:04:53.632445+00:00",
+      "log": "/home/roddur/mlwork1/Vasist/runs/paper_job/prepare.log",
+      "child_pid": 2680460,
+      "exit_code": 0,
+      "finished_utc": "2026-11-19T22:06:09.247568+00:00"
+    },
+    {
+      "stage": "generate",
+      "command": [
+        "/home/roddur/mlwork1/Vasist/.venv/bin/python",
+        "-m",
+        "vasist.cli",
+        "generate",
+        "--samples",
+        "12000000",
+        "--workers",
+        "30",
+        "--out",
+        "data/paper"
+      ],
+      "started_utc": "2026-11-19T22:06:09.248908+00:00",
+      "log": "/home/roddur/mlwork1/Vasist/runs/paper_job/generate.log",
+      "child_pid": 2680520,
+      "exit_code": 0,
+      "finished_utc": "2026-12-02T04:19:05.178500+00:00"
+    },
+    {
+      "stage": "train",
+      "command": [
+        "/home/roddur/mlwork1/Vasist/.venv/bin/python",
+        "-m",
+        "vasist.cli",
+        "train",
+        "--data",
+        "data/paper/spectra.h5",
+        "--out",
+        "runs/paper",
+        "--threads",
+        "8"
+      ],
+      "started_utc": "2026-12-02T04:19:05.189153+00:00",
+      "log": "/home/roddur/mlwork1/Vasist/runs/paper_job/train.log",
+      "child_pid": 4031473,
+      "exit_code": 0,
+      "finished_utc": "2026-12-07T19:21:54.223409+00:00"
+    },
+    {
+      "stage": "evaluate_npe",
+      "command": [
+        "/home/roddur/mlwork1/Vasist/.venv/bin/python",
+        "-m",
+        "vasist.cli",
+        "evaluate",
+        "--data",
+        "data/paper/spectra.h5",
+        "--checkpoint",
+        "runs/paper/best.pt",
+        "--out",
+        "results/paper",
+        "--threads",
+        "8",
+        "--predictive-workers",
+        "30"
+      ],
+      "started_utc": "2026-12-07T19:21:54.224095+00:00",
+      "log": "/home/roddur/mlwork1/Vasist/runs/paper_job/evaluate_npe.log",
+      "child_pid": 511619,
+      "exit_code": 0,
+      "finished_utc": "2026-12-07T23:56:40.427318+00:00"
+    },
+    {
+      "stage": "schematics",
+      "command": [
+        "/home/roddur/mlwork1/Vasist/.venv/bin/python",
+        "-m",
+        "vasist.cli",
+        "schematics"
+      ],
+      "started_utc": "2026-12-07T23:56:40.428213+00:00",
+      "log": "/home/roddur/mlwork1/Vasist/runs/paper_job/schematics.log",
+      "child_pid": 588994,
+      "exit_code": 0,
+      "finished_utc": "2026-12-07T23:56:52.334355+00:00"
+    },
+    {
+      "stage": "multinest",
+      "command": [
+        "/home/roddur/miniconda3/envs/final_sansar/bin/mpiexec",
+        "--bind-to",
+        "none",
+        "-n",
+        "30",
+        "/home/roddur/mlwork1/Vasist/.venv/bin/python",
+        "-m",
+        "vasist.cli",
+        "nested",
+        "--data",
+        "data/paper/spectra.h5",
+        "--out",
+        "runs/multinest"
+      ],
+      "started_utc": "2026-12-07T23:56:52.335195+00:00",
+      "log": "/home/roddur/mlwork1/Vasist/runs/paper_job/multinest.log",
+      "child_pid": 589054
+    }
+  ],
+  "stage": "multinest",
+  "stopped_utc": "2026-12-10T14:52:13.308174+00:00",
+  "stop_reason": "Stopped for course submission; partial MultiNest state retained; comparison not completed."
+}

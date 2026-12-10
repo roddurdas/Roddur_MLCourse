@@ -1,0 +1,192 @@
+{
+  "calibration_pass": false,
+  "coverage": {
+    "0.5": [
+      0.5085,
+      0.501,
+      0.502,
+      0.5435,
+      0.4975,
+      0.4845,
+      0.4995,
+      0.5095,
+      0.502,
+      0.509,
+      0.512,
+      0.4935
+    ],
+    "0.68": [
+      0.674,
+      0.6935,
+      0.697,
+      0.7035,
+      0.6775,
+      0.671,
+      0.6865,
+      0.6875,
+      0.698,
+      0.693,
+      0.6835,
+      0.6625
+    ],
+    "0.9": [
+      0.91,
+      0.9005,
+      0.9065,
+      0.9075,
+      0.8845,
+      0.9005,
+      0.9035,
+      0.9045,
+      0.91,
+      0.899,
+      0.893,
+      0.9
+    ],
+    "0.95": [
+      0.9535,
+      0.945,
+      0.9515,
+      0.95,
+      0.9415,
+      0.947,
+      0.946,
+      0.9505,
+      0.957,
+      0.948,
+      0.947,
+      0.948
+    ]
+  },
+  "dimensions": 12,
+  "encoder": "cnn",
+  "ensemble_members": [
+    "full_r10_cnn_joint_seed42",
+    "full_r10_cnn_joint_seed43",
+    "full_r10_cnn_joint_seed44"
+  ],
+  "joint_classifier": {
+    "accuracy": 0.5875,
+    "alpha_each": 0.0013157894736842105,
+    "fitting_cases": 1400,
+    "paired_permutation_pvalue": 0.0001,
+    "reject_familywise": true,
+    "scope": "Supplemental joint-pair check, not a local conditional classifier proof",
+    "testing_cases": 600
+  },
+  "maximum_coverage_error": 0.04349999999999998,
+  "maximum_gas_closure_error": 5.551115123125783e-16,
+  "maximum_interior_closure_error": 2.220446049250313e-16,
+  "median_68_contraction": [
+    0.11703530998991885,
+    -0.008649400689005216
+  ],
+  "median_68_width": [
+    0.4423771560083911,
+    3.9169593217174157
+  ],
+  "mode": "joint",
+  "n_cases": 2000,
+  "n_draws": 512,
+  "name": "full_r10_cnn_joint_ensemble",
+  "physical_calibration_pass": false,
+  "problem": "full_r10",
+  "radius_support_draws": 32000,
+  "radius_support_invalid_fraction": 0.0013125,
+  "sbc_exceeds_simultaneous_band": [
+    false,
+    false,
+    true,
+    false,
+    false,
+    false,
+    false,
+    true,
+    false,
+    false,
+    false,
+    false
+  ],
+  "sbc_ks_deviation": [
+    0.033729031351034444,
+    0.02685462703083652,
+    0.04857824242368103,
+    0.036205646614209885,
+    0.01623627474047562,
+    0.02825254243633124,
+    0.011763325046375006,
+    0.03979981744190492,
+    0.03400331204848989,
+    0.03226642709689939,
+    0.023066635240695965,
+    0.01962009226359754
+  ],
+  "sbc_pvalues": [
+    0.020638829238759655,
+    0.10972817362582055,
+    0.00015338652483384052,
+    0.010302801833819963,
+    0.6612295392271096,
+    0.08055680405359478,
+    0.941691249904381,
+    0.0034443249610314622,
+    0.019156667481835348,
+    0.03039846076386088,
+    0.23407029626948694,
+    0.4192888673909171
+  ],
+  "science_mae": [
+    0.14843584842852645,
+    1.3757860585589394
+  ],
+  "science_mae_gain": [
+    0.21842276170137664,
+    -0.004506178456008314
+  ],
+  "science_names": [
+    "interior water fraction",
+    "log10 H2O VMR"
+  ],
+  "science_prior_mae": [
+    0.18991833584054862,
+    1.3696143319632066
+  ],
+  "scope": "Predeclared equal mixture of every seed, not a selected successful seed",
+  "seed": 90552,
+  "simultaneous_dkw_95": 0.03928672200598421,
+  "tarp_random_point_checks": [
+    {
+      "pvalue": 0.6141016213315384,
+      "statistic": 0.016861730282476284
+    },
+    {
+      "pvalue": 2.0154547041216522e-05,
+      "statistic": 0.053533802384127416
+    },
+    {
+      "pvalue": 0.22706631778538144,
+      "statistic": 0.023230828185074714
+    },
+    {
+      "pvalue": 0.659038148913434,
+      "statistic": 0.01626532799262148
+    },
+    {
+      "pvalue": 0.04229091826545883,
+      "statistic": 0.030964823921705464
+    },
+    {
+      "pvalue": 0.21645550846061878,
+      "statistic": 0.023487031818512083
+    },
+    {
+      "pvalue": 0.8830374052490504,
+      "statistic": 0.013007223572368942
+    },
+    {
+      "pvalue": 0.14943696162380815,
+      "statistic": 0.02538014304483699
+    }
+  ],
+  "test_nll_unit": -2.12202167038476
+}

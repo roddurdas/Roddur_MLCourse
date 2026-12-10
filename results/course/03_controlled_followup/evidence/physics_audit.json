@@ -1,0 +1,144 @@
+{
+  "boundary_reanchor": [
+    {
+      "analytic_radius_1bar_earth": 2.0931969503992494,
+      "analytic_reanchor_maximum_depth_change_ppm": 0.4050882378633105,
+      "case": 0,
+      "maximum_temperature": 728.4114077830559,
+      "mean_molar_mass": 2.321013948745175,
+      "minimum_temperature": 543.5648130791101,
+      "native_radius_1bar_earth": 2.0933380132985175,
+      "native_reanchor_maximum_depth_change_ppm": 0.013343266454285185,
+      "radius_10bar_earth": 2.0
+    },
+    {
+      "analytic_radius_1bar_earth": 2.12533322183105,
+      "analytic_reanchor_maximum_depth_change_ppm": 0.7765783822223966,
+      "case": 1,
+      "maximum_temperature": 922.6323713153732,
+      "mean_molar_mass": 2.3306720068686757,
+      "minimum_temperature": 724.682132335281,
+      "native_radius_1bar_earth": 2.1255299930763694,
+      "native_reanchor_maximum_depth_change_ppm": 0.03679419916034021,
+      "radius_10bar_earth": 2.0
+    }
+  ],
+  "caveat": "Boundary re-anchoring holds T(P) fixed and changes gravity consistently with the same mass. It is a numerical atmospheric boundary test, not interior EOS validation.",
+  "coupling_change": "full_band replaces the R10 scalar measurement by a separately noisy synthetic passband-radius observation calculated from the same physical spectrum. The surrogate interior law is not replaced by a physical EOS.",
+  "interior_columns": [
+    "solid iron stick",
+    "solid rock stick",
+    "log envelope fraction",
+    "age"
+  ],
+  "native_jacobian": [
+    {
+      "case": 0,
+      "relative_rank_one_residual": 2.3355152745869253e-08,
+      "relative_singular_values": [
+        1.0,
+        2.3355152722946632e-08,
+        1.0338271584087805e-12,
+        4.386619697894098e-14
+      ],
+      "singular_values": [
+        566.1396693715418,
+        1.3222278440690872e-05,
+        5.852905656488675e-10,
+        2.4834394254244572e-11
+      ],
+      "step": 0.001
+    },
+    {
+      "case": 0,
+      "relative_rank_one_residual": 2.335804462359168e-10,
+      "relative_singular_values": [
+        1.0,
+        2.335795980384997e-10,
+        4.602238819131277e-13,
+        4.2946236325454813e-13
+      ],
+      "singular_values": [
+        566.138198381522,
+        1.3223833281219632e-07,
+        2.605503193584484e-10,
+        2.431350486056006e-10
+      ],
+      "step": 0.0001
+    },
+    {
+      "case": 1,
+      "relative_rank_one_residual": 1.0507001110852275e-07,
+      "relative_singular_values": [
+        1.0,
+        1.050700110013951e-07,
+        4.7445042839206165e-12,
+        4.0018753026214056e-14
+      ],
+      "singular_values": [
+        299.90700020657874,
+        3.151123181110063e-05,
+        1.422910047257894e-09,
+        1.2001904172099803e-11
+      ],
+      "step": 0.001
+    },
+    {
+      "case": 1,
+      "relative_rank_one_residual": 1.0505995427716902e-09,
+      "relative_singular_values": [
+        1.0,
+        1.0505994036216807e-09,
+        4.0843866648171623e-13,
+        3.543440546428094e-13
+      ],
+      "singular_values": [
+        299.90562182046966,
+        3.1508066742737473e-07,
+        1.2249305224672253e-10,
+        1.0626977404603823e-10
+      ],
+      "step": 0.0001
+    },
+    {
+      "case": 2,
+      "relative_rank_one_residual": 3.446378320326531e-08,
+      "relative_singular_values": [
+        1.0,
+        3.446307199329952e-08,
+        2.214079177828429e-10,
+        1.647341152835483e-14
+      ],
+      "singular_values": [
+        2822.6223187755854,
+        9.727623618185703e-05,
+        6.249509302874822e-07,
+        4.649821904630938e-11
+      ],
+      "step": 0.001
+    },
+    {
+      "case": 2,
+      "relative_rank_one_residual": 3.446521382064122e-10,
+      "relative_singular_values": [
+        1.0,
+        3.446447628435965e-10,
+        2.2474389099621967e-12,
+        1.8119900375638446e-13
+      ],
+      "singular_values": [
+        2822.6005764452393,
+        9.727945062711683e-07,
+        6.343622362784757e-09,
+        5.114524124540739e-10
+      ],
+      "step": 0.0001
+    }
+  ],
+  "photometric_radius_fractional_offset_quantiles_10_50_90": [
+    0.02132813582017843,
+    0.11975726611876891,
+    0.6749199059942463
+  ],
+  "structural_result": "All four interior/age coordinates enter the current observation map only through R10. Their observation Jacobian has rank at most one, leaving three local null directions. This does not imply that the prior-conditioned water marginal cannot update."
+}

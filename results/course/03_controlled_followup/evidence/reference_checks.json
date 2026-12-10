@@ -1,0 +1,187 @@
+{
+  "records": [
+    {
+      "case": 0,
+      "caveat": "Finite native-grid quadrature, resolution tested, known-by-design control nuisances only",
+      "final_row": 12500,
+      "grid_maximum_quantile_change": 0.005971166288088192,
+      "grid_resolution_pass": true,
+      "grid_shape": [
+        129,
+        129
+      ],
+      "network_vs_grid": {
+        "c2st": 0.5839885222381636,
+        "energy": 0.005015646104188615,
+        "fold_std": 0.02599111227256301,
+        "n_each": 512
+      },
+      "problem": "control2",
+      "reference_repeat": {
+        "c2st": 0.502,
+        "energy": 0.00046882019752050863,
+        "fold_std": 0.02266053838724932,
+        "n_each": 1000
+      },
+      "resolution_comparison": {
+        "c2st": 0.5175,
+        "energy": 0.0003005854505231942,
+        "fold_std": 0.010839741694339395,
+        "n_each": 1000
+      }
+    },
+    {
+      "case": 1,
+      "caveat": "Finite native-grid quadrature, resolution tested, known-by-design control nuisances only",
+      "final_row": 12501,
+      "grid_maximum_quantile_change": 0.006049563717235862,
+      "grid_resolution_pass": true,
+      "grid_shape": [
+        129,
+        129
+      ],
+      "network_vs_grid": {
+        "c2st": 0.60350549976088,
+        "energy": 0.01589148248307523,
+        "fold_std": 0.02452617106408979,
+        "n_each": 512
+      },
+      "problem": "control2",
+      "reference_repeat": {
+        "c2st": 0.5055,
+        "energy": 0.00013870355181702654,
+        "fold_std": 0.021874642854227352,
+        "n_each": 1000
+      },
+      "resolution_comparison": {
+        "c2st": 0.4885,
+        "energy": 0.00031863773963985986,
+        "fold_std": 0.009695359714832666,
+        "n_each": 1000
+      }
+    },
+    {
+      "case": 2,
+      "caveat": "Finite native-grid quadrature, resolution tested, known-by-design control nuisances only",
+      "final_row": 12502,
+      "grid_maximum_quantile_change": 0.003604785623492854,
+      "grid_resolution_pass": true,
+      "grid_shape": [
+        129,
+        129
+      ],
+      "network_vs_grid": {
+        "c2st": 0.523428981348637,
+        "energy": 0.00013989400039965405,
+        "fold_std": 0.015231269978905377,
+        "n_each": 512
+      },
+      "problem": "control2",
+      "reference_repeat": {
+        "c2st": 0.51,
+        "energy": 0.00039156699322184796,
+        "fold_std": 0.020248456731316585,
+        "n_each": 1000
+      },
+      "resolution_comparison": {
+        "c2st": 0.48749999999999993,
+        "energy": 0.0004391541754842354,
+        "fold_std": 0.007905694150420934,
+        "n_each": 1000
+      }
+    },
+    {
+      "case": 0,
+      "caveat": "Finite native-grid quadrature, resolution tested, known-by-design control nuisances only",
+      "final_row": 12500,
+      "grid_maximum_quantile_change": 0.08087842968864006,
+      "grid_resolution_pass": false,
+      "grid_shape": [
+        33,
+        33,
+        17
+      ],
+      "network_vs_grid": {
+        "c2st": 0.8818268770923003,
+        "energy": 0.01704864171338405,
+        "fold_std": 0.011802825568664764,
+        "n_each": 512
+      },
+      "problem": "control3",
+      "reference_repeat": {
+        "c2st": 0.509,
+        "energy": 0.0015246128967798256,
+        "fold_std": 0.012509996003196822,
+        "n_each": 1000
+      },
+      "resolution_comparison": {
+        "c2st": 0.732,
+        "energy": 0.007772022290188349,
+        "fold_std": 0.00871779788708135,
+        "n_each": 1000
+      }
+    },
+    {
+      "case": 1,
+      "caveat": "Finite native-grid quadrature, resolution tested, known-by-design control nuisances only",
+      "final_row": 12501,
+      "grid_maximum_quantile_change": 0.042278558023978285,
+      "grid_resolution_pass": false,
+      "grid_shape": [
+        33,
+        33,
+        17
+      ],
+      "network_vs_grid": {
+        "c2st": 0.7137972262075561,
+        "energy": 0.003700079728207961,
+        "fold_std": 0.03972590945564401,
+        "n_each": 512
+      },
+      "problem": "control3",
+      "reference_repeat": {
+        "c2st": 0.49400000000000005,
+        "energy": 0.00014991601418279377,
+        "fold_std": 0.009165151389911688,
+        "n_each": 1000
+      },
+      "resolution_comparison": {
+        "c2st": 0.742,
+        "energy": 0.003495480551248792,
+        "fold_std": 0.006595452979136484,
+        "n_each": 1000
+      }
+    },
+    {
+      "case": 2,
+      "caveat": "Finite native-grid quadrature, resolution tested, known-by-design control nuisances only",
+      "final_row": 12502,
+      "grid_maximum_quantile_change": 0.21953115391511147,
+      "grid_resolution_pass": false,
+      "grid_shape": [
+        33,
+        33,
+        17
+      ],
+      "network_vs_grid": {
+        "c2st": 0.7715160210425633,
+        "energy": 0.05406595793006769,
+        "fold_std": 0.025456133033655473,
+        "n_each": 512
+      },
+      "problem": "control3",
+      "reference_repeat": {
+        "c2st": 0.4885,
+        "energy": 0.0005228545006264185,
+        "fold_std": 0.015620499351813305,
+        "n_each": 1000
+      },
+      "resolution_comparison": {
+        "c2st": 0.9395,
+        "energy": 0.11226262496494335,
+        "fold_std": 0.011335784048754618,
+        "n_each": 1000
+      }
+    }
+  ]
+}

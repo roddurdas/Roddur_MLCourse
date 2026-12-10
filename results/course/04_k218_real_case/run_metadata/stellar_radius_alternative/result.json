@@ -1,0 +1,51 @@
+{
+  "active_bins": 167,
+  "boundary_parameters": [],
+  "calls": 280,
+  "chi2_per_bin": 1.2792237224047298,
+  "interpretation": "Local profiled fit; no posterior, uncertainty interval, evidence, or detection significance.",
+  "invalid_calls": 0,
+  "log10_CH4_VMR": -1.7457016373371639,
+  "log10_CO2_VMR": -1.3201855344942435,
+  "log10_H2O_VMR": -2.6380132430164154,
+  "name": "stellar_radius_alternative",
+  "objective": 214.34911343412938,
+  "offsets_ppm": [
+    32.538303599027124,
+    9.025402856711025
+  ],
+  "optimality": 33.69309790311673,
+  "optimizer_message": "The maximum number of function evaluations is exceeded.",
+  "optimizer_status": 0,
+  "optimizer_success": false,
+  "parameters": {
+    "R10_earth": 2.3590542784750466,
+    "Teq_parameter_K": 271.45727117789613,
+    "log10_CH4_over_H2He": -1.7150258402777196,
+    "log10_CO2_over_H2He": -1.2895097374347992,
+    "log10_H2O_over_H2He": -2.607337445956971,
+    "log10_cloud_bar": -2.0,
+    "mass_earth": 9.321895945635179
+  },
+  "physics": {
+    "max_radius_ratio": 1.0323818280740926,
+    "mu": 4.593804126347596,
+    "temperature_max": 482.5857792009688,
+    "temperature_min": 246.72544068621067,
+    "vmr": [
+      0.7920327297952274,
+      0.13977048172856954,
+      0.0023013716402168665,
+      0.04784256609289173,
+      0.017959670421941798,
+      9.31803211523797e-05
+    ]
+  },
+  "rms_ppm": 88.08143500114812,
+  "scipy_nfev": 35,
+  "seconds": 157.57235948194284,
+  "setting": {
+    "star": 0.41
+  },
+  "spectral_chi2": 213.63036164158987
+}

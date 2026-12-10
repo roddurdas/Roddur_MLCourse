@@ -1,0 +1,30 @@
+{
+  "datasets": [
+    {
+      "excluded_bins": 1,
+      "instrument_counts": {
+        "NRS1": 31,
+        "NRS2": 31,
+        "O1": 119,
+        "O2": 33
+      },
+      "pipeline": "FIREFLy",
+      "raw_bins": 215,
+      "retained_bins": 214,
+      "selection": "Full bin inside [0.605,5.28] micrometres; independent of observed depth"
+    },
+    {
+      "excluded_bins": 1,
+      "instrument_counts": {
+        "NRS1": 31,
+        "NRS2": 31,
+        "O1": 121,
+        "O2": 34
+      },
+      "pipeline": "exoTEDRF",
+      "raw_bins": 218,
+      "retained_bins": 217,
+      "selection": "Full bin inside [0.605,5.28] micrometres; independent of observed depth"
+    }
+  ]
+}

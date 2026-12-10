@@ -1,0 +1,118 @@
+{
+  "calibration_pass": false,
+  "coverage": {
+    "0.5": [
+      0.5206666666666667,
+      0.498
+    ],
+    "0.68": [
+      0.698,
+      0.6746666666666666
+    ],
+    "0.9": [
+      0.8946666666666667,
+      0.9033333333333333
+    ],
+    "0.95": [
+      0.9466666666666667,
+      0.9566666666666667
+    ]
+  },
+  "dimensions": 2,
+  "encoder": "flat",
+  "ensemble_members": [
+    "control2_flat_joint_seed42",
+    "control2_flat_joint_seed43",
+    "control2_flat_joint_seed44"
+  ],
+  "joint_classifier": {
+    "accuracy": 0.5255555555555556,
+    "alpha_each": 0.0013157894736842105,
+    "fitting_cases": 1050,
+    "paired_permutation_pvalue": 0.0017,
+    "reject_familywise": false,
+    "scope": "Supplemental joint-pair check, not a local conditional classifier proof",
+    "testing_cases": 450
+  },
+  "maximum_coverage_error": 0.020666666666666722,
+  "median_68_contraction": [
+    0.8395658748928639,
+    0.9483160046645179
+  ],
+  "median_68_width": [
+    0.432357816696167,
+    17.54725754261017
+  ],
+  "mode": "joint",
+  "n_cases": 1500,
+  "n_draws": 512,
+  "name": "control2_flat_joint_ensemble",
+  "physical_calibration_pass": null,
+  "problem": "control2",
+  "sbc_exceeds_simultaneous_band": [
+    true,
+    false
+  ],
+  "sbc_ks_deviation": [
+    0.04754071041022445,
+    0.03255733087539353
+  ],
+  "sbc_pvalues": [
+    0.0021955379555536176,
+    0.08136195631042553
+  ],
+  "science_mae": [
+    0.18592210939437906,
+    7.189557468251164
+  ],
+  "science_mae_gain": [
+    0.8135608076182431,
+    0.9430180966198906
+  ],
+  "science_names": [
+    "log10 H2O VMR",
+    "equilibrium temperature K"
+  ],
+  "science_prior_mae": [
+    0.9972265327865237,
+    126.172645028927
+  ],
+  "scope": "Predeclared equal mixture of every seed, not a selected successful seed",
+  "seed": 90552,
+  "simultaneous_dkw_95": 0.03821878523568343,
+  "tarp_random_point_checks": [
+    {
+      "pvalue": 0.7240960754838761,
+      "statistic": 0.017764154152230677
+    },
+    {
+      "pvalue": 0.07337137445020814,
+      "statistic": 0.03308044743178118
+    },
+    {
+      "pvalue": 0.4438049810963619,
+      "statistic": 0.022206793371350397
+    },
+    {
+      "pvalue": 0.13099568239209036,
+      "statistic": 0.03002939333303911
+    },
+    {
+      "pvalue": 0.20740783857144862,
+      "statistic": 0.027366718179593796
+    },
+    {
+      "pvalue": 0.332445651873714,
+      "statistic": 0.02431452408845558
+    },
+    {
+      "pvalue": 0.03836796773261231,
+      "statistic": 0.036189209479421114
+    },
+    {
+      "pvalue": 0.5370300587030878,
+      "statistic": 0.020658995953928727
+    }
+  ],
+  "test_nll_unit": -4.4494317434936965
+}

@@ -1,0 +1,50 @@
+{
+  "criterion": "Finite positive raw hydrostatic radii; maximum pressure-grid radius <= 2*R10; no layer below 200 K; all noiseless transit depths strictly between 0 and 1e6 ppm",
+  "declared_at_utc": "2026-10-27T13:39:47.267944+00:00",
+  "encoder": "flat",
+  "encoder_rule": "Declared complete-vector encoder for the corrected cohort, not selected by final outcomes",
+  "interpretation": "A narrower compact static-atmosphere prior, not proof of full physical validity. Apply the same physical restriction to train, validation and fresh final populations. Retain original unfiltered results and masks. No posterior score was inspected before declaring this correction.",
+  "original_full_r10_changed": false,
+  "populations": [
+    {
+      "by_split": {
+        "0": {
+          "original": 20000,
+          "retained": 17168
+        },
+        "1": {
+          "original": 3000,
+          "retained": 2593
+        },
+        "2": {
+          "original": 2000,
+          "retained": 1727
+        }
+      },
+      "mask_sha256": "b1e881fb0eee3bf02a033fbb5283d8a2c6bd1867cffae919c9445d0711b74e94",
+      "population": "original",
+      "retained": 21488,
+      "rows": 25000
+    },
+    {
+      "by_split": {
+        "2": {
+          "original": 1000,
+          "retained": 851
+        },
+        "3": {
+          "original": 2000,
+          "retained": 1724
+        }
+      },
+      "mask_sha256": "888bd875134aa8692030b2d951e736d0d7131d7a6f536d6790adda7fc3a8f241",
+      "population": "fresh",
+      "retained": 2575,
+      "rows": 3000
+    }
+  ],
+  "stopped_unrestricted_band_runs": [
+    "full_band_cnn_bulk_seed42",
+    "full_band_cnn_bulk_seed43"
+  ]
+}

@@ -1,0 +1,66 @@
+{
+  "archive_bytes": 447958926,
+  "archive_url": "https://zenodo.org/api/records/14735689/files/K2-18_reanalysis_data.zip/content",
+  "doi": "https://doi.org/10.5281/zenodo.14735689",
+  "files": [
+    {
+      "bytes": 6534,
+      "crc32": 3118988335,
+      "local": "data/independent_reductions/K2-18b_NIRISS_SOSS_Ord1_exoTEDRF_R100.dat",
+      "member": "K2-18_zenodo/NIRISS Spectra/Order 1/exoTEDRF/K2-18b_NIRISS_SOSS_Ord1_exoTEDRF_R100.dat",
+      "sha256": "e081bb0f25647682d33b9f935e34b7b1ea44afbfa8d2fe2369e013aa6aecb267"
+    },
+    {
+      "bytes": 6188,
+      "crc32": 2103457732,
+      "local": "data/independent_reductions/K2-18b_NIRISS_SOSS_Ord1_FIREFLy_R100.dat",
+      "member": "K2-18_zenodo/NIRISS Spectra/Order 1/FIREFLy/K2-18b_NIRISS_SOSS_Ord1_FIREFLy_R100.dat",
+      "sha256": "c25245203901026455ebcd6f81b1ac4f760afb69f1e8280e546ad93f22a9b11b"
+    },
+    {
+      "bytes": 1890,
+      "crc32": 3298533979,
+      "local": "data/independent_reductions/K2-18b_NIRISS_SOSS_Ord2_exoTEDRF_R100.dat",
+      "member": "K2-18_zenodo/NIRISS Spectra/Order 2/exoTEDRF/K2-18b_NIRISS_SOSS_Ord2_exoTEDRF_R100.dat",
+      "sha256": "698adcc1e4f32853d791b60126b00bc9b5859804915d625d39d721ca3ad5667f"
+    },
+    {
+      "bytes": 1768,
+      "crc32": 1246972672,
+      "local": "data/independent_reductions/K2-18b_NIRISS_SOSS_Ord2_FIREFLy_R100.dat",
+      "member": "K2-18_zenodo/NIRISS Spectra/Order 2/FIREFLy/K2-18b_NIRISS_SOSS_Ord2_FIREFLy_R100.dat",
+      "sha256": "696be7d93280686c2e4f2e1557f2e47c724fb106ab0e8288dba9556c35ea0ea6"
+    },
+    {
+      "bytes": 1612,
+      "crc32": 2456948325,
+      "local": "data/independent_reductions/K2-18b_NIRSpec_G395H_NRS1_exoTEDRF_R100.dat",
+      "member": "K2-18_zenodo/NIRSpec Spectra/NRS1/exoTEDRF/K2-18b_NIRSpec_G395H_NRS1_exoTEDRF_R100.dat",
+      "sha256": "c095dd7675e54f7de58a3d2e5b26c40c35827f87e727dd629ee7d301e0078d6b"
+    },
+    {
+      "bytes": 1612,
+      "crc32": 4194390459,
+      "local": "data/independent_reductions/K2-18b_NIRSpec_G395H_NRS1_FIREFLy_R100.dat",
+      "member": "K2-18_zenodo/NIRSpec Spectra/NRS1/FIREFLy/K2-18b_NIRSpec_G395H_NRS1_FIREFLy_R100.dat",
+      "sha256": "fbfe342c71e27fe3070d28510a683ea07ac3b818c8a038c3a4bc2757271b4c8d"
+    },
+    {
+      "bytes": 1612,
+      "crc32": 1171135427,
+      "local": "data/independent_reductions/K2-18b_NIRSpec_G395H_NRS2_exoTEDRF_R100.dat",
+      "member": "K2-18_zenodo/NIRSpec Spectra/NRS2/exoTEDRF/K2-18b_NIRSpec_G395H_NRS2_exoTEDRF_R100.dat",
+      "sha256": "6313ec683fc513927c63c7ea0bc11c7c1b907e26d9c13195ca76d944136052ba"
+    },
+    {
+      "bytes": 1612,
+      "crc32": 3597217303,
+      "local": "data/independent_reductions/K2-18b_NIRSpec_G395H_NRS2_FIREFLy_R100.dat",
+      "member": "K2-18_zenodo/NIRSpec Spectra/NRS2/FIREFLy/K2-18b_NIRSpec_G395H_NRS2_FIREFLy_R100.dat",
+      "sha256": "9b00655939122e46c07dd6d9a915f763b60c0bd12c036145e56d6e674053c426"
+    }
+  ],
+  "method": "HTTP ranges, local headers, DEFLATE, verified ZIP CRC and size",
+  "selection": "All eight FIREFLy/exoTEDRF NIRISS order1/order2 and NIRSpec NRS1/NRS2 R100 spectra, selected before fitting.",
+  "transferred_bytes": 140574
+}

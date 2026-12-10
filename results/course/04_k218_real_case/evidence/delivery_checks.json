@@ -1,0 +1,22 @@
+{
+  "checks": [
+    "raw data hashes",
+    "frozen numerical source snapshots",
+    "array shape and finiteness",
+    "independent recomputation of offsets, residuals and objectives",
+    "minimum recorded objective matches chosen fit",
+    "compact-domain checks",
+    "gas closure"
+  ],
+  "compatible_interior_examples": 6,
+  "completed_runs": 17,
+  "figure_pages": 6,
+  "followup_plan_sha256": "df335c1236b44a2c356cab12d4253c62e741c70d822733c3d3e2adf7c4d3bf8d",
+  "invalid_attempts": 0,
+  "native_fit_calls": 2502,
+  "neural_posterior_claim": false,
+  "plan_sha256": "f3218e9ef26c01510f309a0fc0ffaf3e8ae1e97f8e7483d2572eaf75a09bd0a3",
+  "primary_fit": "baseline_start1",
+  "scipy_successes": 15,
+  "status": "passed"
+}

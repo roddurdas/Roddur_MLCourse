@@ -1,0 +1,18 @@
+[
+  {
+    "index": 1,
+    "error": "ValueError('posterior draw outside prior')"
+  },
+  {
+    "index": 16,
+    "error": "ValueError('posterior draw outside prior')"
+  },
+  {
+    "index": 73,
+    "error": "ValueError('posterior draw outside prior')"
+  },
+  {
+    "index": 145,
+    "error": "ValueError('posterior draw outside prior')"
+  }
+]

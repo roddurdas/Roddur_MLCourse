@@ -1,0 +1,80 @@
+{
+  "seed": 43,
+  "source_directory": "/home/roddur/mlwork1/coupled_retrieval/artifacts/poc_noleak_seed43",
+  "dataset_checksum_verified": true,
+  "schema_version": "1.1",
+  "split_sizes": [
+    7000,
+    1500,
+    1500
+  ],
+  "posterior_shape": [
+    1500,
+    512,
+    2
+  ],
+  "gate_recomputed_matches_original": true,
+  "checkpoint_loaded_and_resampled": true,
+  "fresh_checkpoint_test_nll": 2.2382647705078127,
+  "gate": {
+    "passed": true,
+    "finite": true,
+    "support_valid": true,
+    "coverage_within_tolerance": true,
+    "beats_prior_mae": true,
+    "has_positive_contraction": true,
+    "posterior_mae": [
+      0.14421085546932907,
+      0.9567080948040839
+    ],
+    "prior_mae": [
+      0.19300710802381005,
+      1.253083558109882
+    ],
+    "mae_improvement_fraction": [
+      0.25282101293627635,
+      0.2365169197119169
+    ],
+    "posterior_std_median": [
+      0.20011386013350055,
+      1.2028524652876185
+    ],
+    "prior_std": [
+      0.2300648740702914,
+      1.4390933182674848
+    ],
+    "contraction": [
+      0.13018507956864356,
+      0.16415950931123435
+    ],
+    "coverage": {
+      "0.50": [
+        0.4806666666666667,
+        0.4673333333333333
+      ],
+      "0.68": [
+        0.6766666666666666,
+        0.646
+      ],
+      "0.90": [
+        0.9046666666666666,
+        0.8793333333333333
+      ],
+      "0.95": [
+        0.958,
+        0.934
+      ]
+    },
+    "maximum_coverage_error": 0.03400000000000003,
+    "sbc_ecdf_deviation": [
+      0.02563732357304238,
+      0.03972192954177767
+    ],
+    "sbc_dkw_95_bound": 0.03506603035281646,
+    "sbc_ks_pvalues_diagnostic_only": [
+      0.27299072297687643,
+      0.017115007177604887
+    ],
+    "test_nll_transformed": 2.2382647705078127
+  }
+}

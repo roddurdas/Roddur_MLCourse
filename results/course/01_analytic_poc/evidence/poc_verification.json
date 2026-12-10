@@ -1,0 +1,247 @@
+{
+  "verified_at_utc": "2026-10-04T14:50:46.254081+00:00",
+  "runs": [
+    {
+      "seed": 42,
+      "source_directory": "/home/roddur/mlwork1/coupled_retrieval/artifacts/poc_noleak_seed42",
+      "dataset_checksum_verified": true,
+      "schema_version": "1.1",
+      "split_sizes": [
+        7000,
+        1500,
+        1500
+      ],
+      "posterior_shape": [
+        1500,
+        512,
+        2
+      ],
+      "gate_recomputed_matches_original": true,
+      "checkpoint_loaded_and_resampled": true,
+      "fresh_checkpoint_test_nll": 2.092278015136719,
+      "gate": {
+        "passed": true,
+        "finite": true,
+        "support_valid": true,
+        "coverage_within_tolerance": true,
+        "beats_prior_mae": true,
+        "has_positive_contraction": true,
+        "posterior_mae": [
+          0.1397533513105674,
+          0.8818700494838609
+        ],
+        "prior_mae": [
+          0.19121695238726097,
+          1.2452379212285383
+        ],
+        "mae_improvement_fraction": [
+          0.26913723095255293,
+          0.2918059798453475
+        ],
+        "posterior_std_median": [
+          0.1925018787941009,
+          1.1753928097360498
+        ],
+        "prior_std": [
+          0.23032737084216592,
+          1.4451522174961111
+        ],
+        "contraction": [
+          0.16422491130672134,
+          0.18666504780198856
+        ],
+        "coverage": {
+          "0.50": [
+            0.49266666666666664,
+            0.514
+          ],
+          "0.68": [
+            0.6773333333333333,
+            0.696
+          ],
+          "0.90": [
+            0.9033333333333333,
+            0.884
+          ],
+          "0.95": [
+            0.9533333333333334,
+            0.9373333333333334
+          ]
+        },
+        "maximum_coverage_error": 0.016000000000000014,
+        "sbc_ecdf_deviation": [
+          0.02457929811407583,
+          0.026771907745023804
+        ],
+        "sbc_dkw_95_bound": 0.03506603035281646,
+        "sbc_ks_pvalues_diagnostic_only": [
+          0.3198888424211469,
+          0.22845292011079188
+        ],
+        "test_nll_transformed": 2.092278015136719
+      }
+    },
+    {
+      "seed": 43,
+      "source_directory": "/home/roddur/mlwork1/coupled_retrieval/artifacts/poc_noleak_seed43",
+      "dataset_checksum_verified": true,
+      "schema_version": "1.1",
+      "split_sizes": [
+        7000,
+        1500,
+        1500
+      ],
+      "posterior_shape": [
+        1500,
+        512,
+        2
+      ],
+      "gate_recomputed_matches_original": true,
+      "checkpoint_loaded_and_resampled": true,
+      "fresh_checkpoint_test_nll": 2.2382647705078127,
+      "gate": {
+        "passed": true,
+        "finite": true,
+        "support_valid": true,
+        "coverage_within_tolerance": true,
+        "beats_prior_mae": true,
+        "has_positive_contraction": true,
+        "posterior_mae": [
+          0.14421085546932907,
+          0.9567080948040839
+        ],
+        "prior_mae": [
+          0.19300710802381005,
+          1.253083558109882
+        ],
+        "mae_improvement_fraction": [
+          0.25282101293627635,
+          0.2365169197119169
+        ],
+        "posterior_std_median": [
+          0.20011386013350055,
+          1.2028524652876185
+        ],
+        "prior_std": [
+          0.2300648740702914,
+          1.4390933182674848
+        ],
+        "contraction": [
+          0.13018507956864356,
+          0.16415950931123435
+        ],
+        "coverage": {
+          "0.50": [
+            0.4806666666666667,
+            0.4673333333333333
+          ],
+          "0.68": [
+            0.6766666666666666,
+            0.646
+          ],
+          "0.90": [
+            0.9046666666666666,
+            0.8793333333333333
+          ],
+          "0.95": [
+            0.958,
+            0.934
+          ]
+        },
+        "maximum_coverage_error": 0.03400000000000003,
+        "sbc_ecdf_deviation": [
+          0.02563732357304238,
+          0.03972192954177767
+        ],
+        "sbc_dkw_95_bound": 0.03506603035281646,
+        "sbc_ks_pvalues_diagnostic_only": [
+          0.27299072297687643,
+          0.017115007177604887
+        ],
+        "test_nll_transformed": 2.2382647705078127
+      }
+    },
+    {
+      "seed": 44,
+      "source_directory": "/home/roddur/mlwork1/coupled_retrieval/artifacts/poc_noleak_seed44",
+      "dataset_checksum_verified": true,
+      "schema_version": "1.1",
+      "split_sizes": [
+        7000,
+        1500,
+        1500
+      ],
+      "posterior_shape": [
+        1500,
+        512,
+        2
+      ],
+      "gate_recomputed_matches_original": true,
+      "checkpoint_loaded_and_resampled": true,
+      "fresh_checkpoint_test_nll": 2.0893350830078123,
+      "gate": {
+        "passed": true,
+        "finite": true,
+        "support_valid": true,
+        "coverage_within_tolerance": true,
+        "beats_prior_mae": true,
+        "has_positive_contraction": true,
+        "posterior_mae": [
+          0.13897610964879867,
+          0.8996141527538392
+        ],
+        "prior_mae": [
+          0.18416635118556446,
+          1.2647230068969424
+        ],
+        "mae_improvement_fraction": [
+          0.2453772974588202,
+          0.28868681296382437
+        ],
+        "posterior_std_median": [
+          0.1869123365464292,
+          1.2568928320384103
+        ],
+        "prior_std": [
+          0.23277232007254858,
+          1.43625974398558
+        ],
+        "contraction": [
+          0.19701648164964858,
+          0.1248847311207314
+        ],
+        "coverage": {
+          "0.50": [
+            0.506,
+            0.5086666666666667
+          ],
+          "0.68": [
+            0.6806666666666666,
+            0.702
+          ],
+          "0.90": [
+            0.9,
+            0.9026666666666666
+          ],
+          "0.95": [
+            0.948,
+            0.9506666666666667
+          ]
+        },
+        "maximum_coverage_error": 0.02199999999999991,
+        "sbc_ecdf_deviation": [
+          0.043317438863791635,
+          0.029733541795172735
+        ],
+        "sbc_dkw_95_bound": 0.03506603035281646,
+        "sbc_ks_pvalues_diagnostic_only": [
+          0.006967753623150366,
+          0.13815404015451482
+        ],
+        "test_nll_transformed": 2.0893350830078123
+      }
+    }
+  ],
+  "all_three_gates_passed": true,
+  "note": "Existing trained runs reverified today; no full retraining performed. Fresh 16-draw checkpoint smoke samples verify executable checkpoints; scientific metrics use the archived 512-draw samples."
+}

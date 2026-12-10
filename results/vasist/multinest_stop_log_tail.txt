@@ -1,0 +1,60 @@
+Nested Sampling ln(Z):              14116.539580
+Importance Nested Sampling ln(Z):   14148.324035 +/-  0.845256
+Acceptance Rate:                        0.043388
+Replacements:                              71750
+Total Samples:                           1653671
+Nested Sampling ln(Z):              14116.676632
+Importance Nested Sampling ln(Z):   14148.537373 +/-  0.703112
+Acceptance Rate:                        0.043296
+Replacements:                              71800
+Total Samples:                           1658352
+Nested Sampling ln(Z):              14116.813957
+Importance Nested Sampling ln(Z):   14148.521859 +/-  0.702638
+Acceptance Rate:                        0.043223
+Replacements:                              71850
+Total Samples:                           1662325
+Nested Sampling ln(Z):              14116.950196
+Importance Nested Sampling ln(Z):   14148.508883 +/-  0.702208
+Acceptance Rate:                        0.043150
+Replacements:                              71900
+Total Samples:                           1666299
+Nested Sampling ln(Z):              14117.085875
+Importance Nested Sampling ln(Z):   14148.496061 +/-  0.701810
+Acceptance Rate:                        0.043073
+Replacements:                              71950
+Total Samples:                           1670434
+Nested Sampling ln(Z):              14117.219138
+Importance Nested Sampling ln(Z):   14148.481995 +/-  0.701366
+Acceptance Rate:                        0.043014
+Replacements:                              72000
+Total Samples:                           1673858
+Nested Sampling ln(Z):              14117.354983
+Importance Nested Sampling ln(Z):   14148.470403 +/-  0.700990
+Acceptance Rate:                        0.042947
+Replacements:                              72050
+Total Samples:                           1677653
+Nested Sampling ln(Z):              14117.491894
+Importance Nested Sampling ln(Z):   14148.458281 +/-  0.700399
+Acceptance Rate:                        0.042885
+Replacements:                              72100
+Total Samples:                           1681236
+Nested Sampling ln(Z):              14117.627315
+Importance Nested Sampling ln(Z):   14148.446761 +/-  0.699993
+/home/roddur/miniconda3/envs/SBI/lib/python3.12/site-packages/petitRADTRANS/radtrans.py:1919: RuntimeWarning: overflow encountered in power
+  (4.0 * np.pi * clouds_particles_densities * cloud_particles_mean_radii ** 3)
+Acceptance Rate:                        0.042818
+Replacements:                              72150
+Total Samples:                           1685041
+Nested Sampling ln(Z):              14117.762633
+Importance Nested Sampling ln(Z):   14148.433861 +/-  0.699343
+
+===================================================================================
+=   BAD TERMINATION OF ONE OF YOUR APPLICATION PROCESSES
+=   PID 589058 RUNNING AT jayesh-Precision-7820-Tower
+=   EXIT CODE: 15
+=   CLEANING UP REMAINING PROCESSES
+=   YOU CAN IGNORE THE BELOW CLEANUP MESSAGES
+===================================================================================
+YOUR APPLICATION TERMINATED WITH THE EXIT STRING: Terminated (signal 15)
+This typically refers to a problem with your application.
+Please see the FAQ page for debugging suggestions

@@ -1,0 +1,12 @@
+{
+  "calibrated_neural_real_data_posterior": false,
+  "completed_fits": 17,
+  "native_rechecks": "passed",
+  "optimizer_forward_evaluations": 2502,
+  "optimizer_success_flags": 15,
+  "portability": "Includes small public spectra, fits, source and reports; requires the local repository, compatible environment and pinned external opacity files for recomputation.",
+  "prior_archives_unchanged": true,
+  "scope": "Real-data forward-model compatibility and sensitivity study",
+  "status": "COMPLETE_REVIEWED",
+  "tests_passed": 110
+}

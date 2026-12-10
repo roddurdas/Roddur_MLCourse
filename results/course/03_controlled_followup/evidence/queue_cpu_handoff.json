@@ -1,0 +1,47 @@
+{
+  "active": [
+    {
+      "core": 9,
+      "name": "full_r10_cnn_joint_seed44",
+      "pid": 180942
+    },
+    {
+      "core": 8,
+      "name": "full_r10_flat_joint_seed42",
+      "pid": 181018
+    }
+  ],
+  "cpu_ids": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9
+  ],
+  "elapsed_seconds": 870.2576268920093,
+  "evaluated": 0,
+  "expected_fits": 33,
+  "failures": [],
+  "finished": [
+    {
+      "name": "full_r10_cnn_joint_seed43",
+      "phase": "training",
+      "returncode": 0
+    },
+    {
+      "name": "full_r10_cnn_joint_seed42",
+      "phase": "training",
+      "returncode": 0
+    }
+  ],
+  "generation_active": true,
+  "generation_complete": false,
+  "generation_pid": 179822,
+  "phase": "training",
+  "trained": 2
+}

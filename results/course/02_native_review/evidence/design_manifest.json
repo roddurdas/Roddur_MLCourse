@@ -1,0 +1,28 @@
+{
+  "bin_response": "Top-hat response, piecewise-linear depth integration; constant stellar flux",
+  "contract": "Radius-selected prior, surrogate radius at 10 bar, age replaces free reference radius",
+  "count": 25000,
+  "design_sha256": "ff4d08a60ca21cf0d9934de6f46acb8d4b651b282622070c8a778f0b9ab894f8",
+  "iid": true,
+  "note": "Twelve continuous targets plus marginalized mass. No archived PoC model is reused.",
+  "reference_pressure_bar": 10.0,
+  "seed": 20261026,
+  "stellar_radius_solar": 0.45,
+  "target_names": [
+    "solid_iron_stick",
+    "solid_rock_stick",
+    "log_f_hhe",
+    "ln_h2o_over_h2he",
+    "ln_co2_over_h2he",
+    "ln_ch4_over_h2he",
+    "ln_n2_over_h2he",
+    "temperature_k",
+    "age_gyr",
+    "log_kappa_ir",
+    "log_gamma",
+    "log_cloud_bar"
+  ],
+  "test": 2000,
+  "training": 20000,
+  "validation": 3000
+}

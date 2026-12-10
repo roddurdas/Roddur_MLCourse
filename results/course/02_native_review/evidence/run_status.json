@@ -1,0 +1,114 @@
+{
+  "started_unix": 1793041066.247222,
+  "elapsed_seconds": 5120.810087680817,
+  "active": [],
+  "external_jobs": [],
+  "pending": [],
+  "finished": [
+    {
+      "name": "reference_refined_case0_seed3303",
+      "returncode": 0
+    },
+    {
+      "name": "reference_refined_case0_seed4404",
+      "returncode": 0
+    },
+    {
+      "name": "reference_refined_case1_seed3303",
+      "returncode": 0
+    },
+    {
+      "name": "reference_refined_case1_seed4404",
+      "returncode": 0
+    },
+    {
+      "name": "reference_refined_case2_seed3303",
+      "returncode": 0
+    },
+    {
+      "name": "reference_refined_case2_seed4404",
+      "returncode": 0
+    },
+    {
+      "name": "analytic_mdn_bulk_n20000_seed42",
+      "returncode": 0
+    },
+    {
+      "name": "analytic_mdn_joint_n20000_seed43",
+      "returncode": 0
+    },
+    {
+      "name": "analytic_mdn_joint_n20000_seed44",
+      "returncode": 0
+    },
+    {
+      "name": "analytic_mdn_bulk_n20000_seed43",
+      "returncode": 0
+    },
+    {
+      "name": "analytic_mdn_bulk_n20000_seed44",
+      "returncode": 0
+    },
+    {
+      "name": "prt_mdn_bulk_n20000_seed43",
+      "returncode": 0
+    },
+    {
+      "name": "prt_mdn_bulk_n20000_seed44",
+      "returncode": 0
+    },
+    {
+      "name": "prt_mdn_bulk_n20000_seed42",
+      "returncode": 0
+    },
+    {
+      "name": "prt_mdn_joint_n2000_seed42",
+      "returncode": 0
+    },
+    {
+      "name": "prt_mdn_joint_n20000_seed44",
+      "returncode": 0
+    },
+    {
+      "name": "prt_mdn_joint_n20000_seed43",
+      "returncode": 0
+    },
+    {
+      "name": "prt_mdn_joint_n5000_seed42",
+      "returncode": 0
+    },
+    {
+      "name": "prt_mdn_joint_n20000_seed42",
+      "returncode": 0
+    },
+    {
+      "name": "prt_mdn_joint_n10000_seed42",
+      "returncode": 0
+    },
+    {
+      "name": "prt_flow_joint_n20000_seed42",
+      "returncode": 0
+    },
+    {
+      "name": "prt_flow_joint_n20000_seed44",
+      "returncode": 0
+    },
+    {
+      "name": "prt_flow_joint_n20000_seed43",
+      "returncode": 0
+    },
+    {
+      "name": "analytic_flow_joint_n20000_seed42",
+      "returncode": 0
+    },
+    {
+      "name": "analytic_flow_joint_n20000_seed44",
+      "returncode": 0
+    },
+    {
+      "name": "analytic_flow_joint_n20000_seed43",
+      "returncode": 0
+    }
+  ],
+  "cpu_core_budget": 10
+}

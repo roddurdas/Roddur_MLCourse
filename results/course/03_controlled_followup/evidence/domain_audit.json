@@ -1,0 +1,33 @@
+{
+  "interpretation": "A finite pRT spectrum is not proof of a physically valid atmosphere. pRT's transmission calculation replaces negative hydrostatic radii internally. Flags describe the prior population; no case is removed to improve a score. A physically restricted prior would be a separate experiment with matching training and final populations.",
+  "records": [
+    {
+      "cold_cia": 545,
+      "excluded_rows": 0,
+      "hydrostatic_invalid": 578,
+      "population": "original_full",
+      "rows": 25000
+    },
+    {
+      "cold_cia": 68,
+      "excluded_rows": 0,
+      "hydrostatic_invalid": 57,
+      "population": "fresh_full",
+      "rows": 3000
+    },
+    {
+      "cold_cia": 0,
+      "excluded_rows": 0,
+      "hydrostatic_invalid": 0,
+      "population": "control2",
+      "rows": 14000
+    },
+    {
+      "cold_cia": 0,
+      "excluded_rows": 0,
+      "hydrostatic_invalid": 0,
+      "population": "control3",
+      "rows": 14000
+    }
+  ]
+}

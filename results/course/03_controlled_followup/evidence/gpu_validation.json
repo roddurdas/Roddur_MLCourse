@@ -1,0 +1,43 @@
+{
+  "cuda_version": "12.6",
+  "deterministic_algorithms": true,
+  "device": "NVIDIA RTX A6000",
+  "status": "passed",
+  "tests": [
+    {
+      "dimension": 2,
+      "encoder": "cnn",
+      "max_cpu_gpu_log_prob_difference": 3.814697265625e-06
+    },
+    {
+      "dimension": 2,
+      "encoder": "flat",
+      "max_cpu_gpu_log_prob_difference": 4.291534423828125e-06
+    },
+    {
+      "dimension": 2,
+      "encoder": "shape",
+      "max_cpu_gpu_log_prob_difference": 6.4373016357421875e-06
+    },
+    {
+      "dimension": 12,
+      "encoder": "cnn",
+      "max_cpu_gpu_log_prob_difference": 1.33514404296875e-05
+    },
+    {
+      "dimension": 12,
+      "encoder": "flat",
+      "max_cpu_gpu_log_prob_difference": 9.5367431640625e-06
+    },
+    {
+      "dimension": 12,
+      "encoder": "shape",
+      "max_cpu_gpu_log_prob_difference": 1.52587890625e-05
+    }
+  ],
+  "tf32": false,
+  "timing_cases": 64,
+  "timing_draws": 512,
+  "timing_seconds": 0.14591735502472147,
+  "torch_version": "2.13.0+cu126"
+}

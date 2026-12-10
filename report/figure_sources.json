@@ -1,0 +1,92 @@
+[
+  {
+    "figure": "poc.pdf",
+    "source": "course_poster_2026-11-20/portrait_assets/poc_recovery.pdf",
+    "sha256": "c1a930cef053316d3452dd5fd3a479b5da0be28418b11c4b2779ff266f143202"
+  },
+  {
+    "figure": "flowchart.pdf",
+    "source": "presentation3_followup_2026-10-27/figures/11_model_flowchart.pdf",
+    "sha256": "2a1a132a6310bfc969fdb6ae31b904bea9749b699440fa4004d38454d355d3c6"
+  },
+  {
+    "figure": "learning_curve.pdf",
+    "source": "presentation3_results_2026-10-26/figures/05_prt_learning_curve.pdf",
+    "sha256": "9721389b954660cffae9f1f1c8778629c3c1a55f4e32a42072eba30476b9ebe3"
+  },
+  {
+    "figure": "encoder.pdf",
+    "source": "presentation3_followup_2026-10-27/figures/03_encoder_validation.pdf",
+    "sha256": "f68b03e7afdd2efc7c0d6392971f5d6bf2c2b5bfe3f9019ace9a1c77e466568e"
+  },
+  {
+    "figure": "calibration.pdf",
+    "source": "presentation3_followup_2026-10-27/figures/04_fresh_rank_checks.pdf",
+    "sha256": "f517baaea2929406e5e86bf5f788e329410f48853d3f77d00f1d8bec25372241"
+  },
+  {
+    "figure": "identifiability.pdf",
+    "source": "presentation3_followup_2026-10-27/figures/01_interior_identifiability.pdf",
+    "sha256": "3b3d0c5e8cc5969edc6e074e27773c440dc0c67c37d1ab1b848f081df670674e"
+  },
+  {
+    "figure": "sensitivity.pdf",
+    "source": "presentation3_followup_2026-10-27/figures/02_native_spectral_sensitivity.pdf",
+    "sha256": "05e80f419b56934c5665ad499e3f8bc1089b97e9413dbf661213d6d9b54b861c"
+  },
+  {
+    "figure": "compact.pdf",
+    "source": "presentation3_followup_2026-10-27/figures/09_passband_information_gain.pdf",
+    "sha256": "b321427ffbd608114b239e17cfc4c11203302b7db016d53b81fc2fadacc8758d"
+  },
+  {
+    "figure": "physical.pdf",
+    "source": "presentation3_followup_2026-10-27/figures/12_training_scaling_audit.pdf",
+    "sha256": "87e66e67239e0f9fc2aea743cf835212879d57d289ce7efe4ab2746af7247e58"
+  },
+  {
+    "figure": "control_predictive.pdf",
+    "source": "presentation3_followup_2026-10-27/figures/08_native_posterior_predictive.pdf",
+    "sha256": "18a84f46f66c2b2e7d45bf76969df377e7e917e3d19555eaf20db6f3fe2fa609"
+  },
+  {
+    "figure": "k218.pdf",
+    "source": "k218_real_case_2026-10-29/figures/01_observed_spectrum_and_fit.pdf",
+    "sha256": "366250180c03dbfb13ca40f7beb8e1a3b6d174f6c5172e2f6d3dab902dee774a"
+  },
+  {
+    "figure": "reductions.pdf",
+    "source": "k218_real_case_2026-10-29/figures/03_reduction_comparison.pdf",
+    "sha256": "4aac82778ad206fcba6afe57359e06c5712abcae2a8eea13b1932e38035bb039"
+  },
+  {
+    "figure": "interiors.pdf",
+    "source": "k218_real_case_2026-10-29/figures/05_interior_nonuniqueness.pdf",
+    "sha256": "cc21c8191ecd00d8538d82d3d81849a39135c18bd2b87f5061d7887dec3b486a"
+  },
+  {
+    "figure": "vasist_fig02_corner_and_PT.pdf",
+    "source": "Vasist/results/paper/figures/fig02_corner_and_PT.pdf",
+    "sha256": "c3414324f1c0bf796deedc10e426979169539048071c15609ef2562f2c77a211"
+  },
+  {
+    "figure": "vasist_fig03_posterior_predictive.pdf",
+    "source": "Vasist/results/paper/figures/fig03_posterior_predictive.pdf",
+    "sha256": "2a7f5150c95d5d8f146aef0a043948baa51877dcc82a92be44d0deda6cb4efb3"
+  },
+  {
+    "figure": "vasist_fig04_cloudless_counterfactual.pdf",
+    "source": "Vasist/results/paper/figures/fig04_cloudless_counterfactual.pdf",
+    "sha256": "18a15e9576391c1c421e9e3f1c0eb9ff24aa109112a00b548ec094e8d23a88c7"
+  },
+  {
+    "figure": "vasist_fig05_coverage.pdf",
+    "source": "Vasist/results/paper/figures/fig05_coverage.pdf",
+    "sha256": "a3048ff04fdde054cccbecbe74a806487e23fb1ce15dbac7d07ec1f6de4da25b"
+  },
+  {
+    "figure": "vasist_training.pdf",
+    "source": "Vasist/runs/paper/loss.csv (rendered by report/plot_training.py)",
+    "sha256": "e4762659af0c40132ace0f349f15632e8c0f5ade219c32403e90d5332e5d99e7"
+  }
+]

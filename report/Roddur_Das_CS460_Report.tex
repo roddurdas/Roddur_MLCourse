@@ -1,0 +1,309 @@
+\documentclass[10pt,twocolumn]{article}
+\usepackage[margin=0.7in]{geometry}
+\usepackage{graphicx}
+\usepackage{booktabs}
+\usepackage{amsmath,amssymb}
+\usepackage[T1]{fontenc}
+\usepackage{microtype}
+\usepackage[hidelinks]{hyperref}
+\usepackage{url}
+\usepackage{placeins}
+\graphicspath{{figures/}}
+\setlength{\emergencystretch}{2em}
+\title{Joint Interior--Atmosphere Inference for Sub-Neptunes:\\From a Neural Proof of Concept to Physical Validation and Reproduction}
+\author{Roddur Das (2211091) \\ NISER \\ CS460 -- Machine Learning}
+\date{10 December 2026}
+\begin{document}
+\maketitle
+\begin{abstract}
+This project investigated whether planetary spectra improve joint inference of interior and atmospheric properties beyond mass and radius alone. I developed an analytic mixture-density-network proof of concept, extended it to native radiative-transfer simulations and twelve targets, compared density estimators and encoders, and evaluated recovery and uncertainty calibration. Spectra improved atmospheric log-water prediction in a corrected matched experiment, but the full posterior failed calibration. Audits exposed unphysical simulated populations, scaling problems and a radius-mediated identifiability bottleneck. Real K2-18 b forward fits demonstrated reduction sensitivity rather than validated composition retrieval. These findings motivated a separate reproduction of Vasist et al.: twelve million simulations were attempted, neural training and initial evaluation completed, and MultiNest was stopped before the reference comparison finished. Continuing work will reproduce the Baumeister--Tosi interior model before physically consistent coupling and renewed calibration.
+\end{abstract}
+
+\section{Introduction}
+Sub-Neptune planets can contain different combinations of rock, iron, water and gas while having similar masses and radii. A spectrum potentially adds information about atmospheric composition and temperature, but atmospheric abundance is not the same quantity as bulk interior composition. Inferring an interior from an atmosphere therefore requires both a statistical inverse model and explicit physical assumptions linking the two.
+
+The original aim was a fast joint posterior estimator for sub-Neptune interiors and atmospheres, with K2-18 b as an eventual case study. The principal research question was: \emph{does adding a spectrum to bulk measurements improve recovery of interior and atmospheric water while preserving trustworthy uncertainty?} A related question was whether the chosen forward model actually contained enough independent information to identify its interior variables.
+
+I began with a deliberately simplified simulator and a two-target neural estimator. The work then moved through native petitRADTRANS (pRT) simulations, twelve-target experiments, calibration and reference checks, physical-domain diagnosis, and real-spectrum forward fits. The principal outcome is mixed: there is evidence of improved atmospheric prediction within a defined synthetic problem, but no validated full joint retrieval. The failure was useful because it showed where increasing model flexibility or obtaining a better-looking spectrum was insufficient.
+
+After the coupled-model calibration failures, I redirected the simulation, conditional-density estimation and diagnostic workflow toward reproducing Vasist et al.'s atmospheric benchmark \cite{vasist}. This was a separate benchmark implementation, not reuse of the failed joint model's trained weights. Reproducing the atmospheric and interior base models independently is now the route toward a better coupled model. This report follows the complete course trajectory and includes the December run, rather than freezing the discussion at the November poster.
+
+\section{Related Work}
+Vasist et al. \cite{vasist} use neural posterior estimation to amortize atmospheric retrieval. A residual multilayer perceptron compresses spectra, and an autoregressive normalizing flow represents the conditional parameter density. Their work uses pRT simulations and comparison with MultiNest; rapid inference makes repeated posterior diagnostics practical. It provides a methodological benchmark for the atmospheric part of this project, but its emission-spectrum problem is different from the sub-Neptune transmission problem used earlier here.
+
+Baumeister and Tosi's ExoMDN \cite{exomdn} applies mixture density networks to rapid characterization of planetary interiors. This motivates a probabilistic interior model rather than a unique mass--radius inversion. However, my course implementation used an algebraic interior/envelope surrogate; it was not a reproduction of ExoMDN. Reproducing that interior paper remains continuing work after the course.
+
+The analytic foundation used simplified mass--radius/envelope relations and transmission ideas \cite{lopez,heng}; the later native atmosphere used pRT \cite{prt}. Simulation-based calibration (SBC) \cite{talts} motivated testing posterior uncertainty rather than reporting only prediction errors. Dynesty \cite{dynesty}, finite grids, importance sampling and MultiNest \cite{multinest} supplied or motivated numerical reference checks, with their own convergence limitations. Public K2-18 b spectra \cite{stevenson,schmidt} were used for observational compatibility tests, not as supervised labels for true planetary composition.
+
+What remains open is a validated interior--atmosphere coupling with consistent pressure boundaries, chemistry and evolution, and a calibrated inverse model under an observationally appropriate noise and instrument model.
+
+\section{Method}
+\subsection{Forward and inverse problems}
+Let $\theta$ denote physical parameters and $x$ noisy observations. The simulator defines the forward distribution $p(x\mid\theta)$, while the inverse problem is
+\begin{equation}
+p(\theta\mid x)\propto p(x\mid\theta)p(\theta).
+\end{equation}
+Here $p(\theta)$ is the prior and the omitted normalizing constant is the evidence for a fixed observation. A learned conditional density $q_\phi(\theta\mid x)$ approximates the posterior; $\phi$ denotes network weights. Multiple parameter combinations can fit the same observation, so point regression alone is inadequate.
+
+The early simulator generated simplex-valid interior fractions, closed atmospheric compositions and noisy bulk/spectral measurements. Hydrogen and helium were separate species, and mean molecular weight was derived rather than independently predicted. A latent atmosphere class replaced an arbitrary hard classification threshold. The interior radius was a surrogate, not an equation-of-state (EOS) or self-consistent evolutionary calculation.
+
+The native extension used a shared $10$-bar reference radius $R_{10}$, a temperature--pressure profile and pRT transmission spectra. The observation model schematically gives
+\begin{equation}
+d_b=10^6\left\langle\left(\frac{R_{\mathrm{tr}}(\lambda)}{R_\star}\right)^2\right\rangle_b+\epsilon_b,
+\end{equation}
+where $d_b$ is depth in parts per million (ppm), $R_{\mathrm{tr}}$ is wavelength-dependent transit radius, $R_\star$ is stellar radius, and brackets denote bin integration. The joint synthetic input included noisy mass/radius and 100 transmission bins over $0.605$--$5.28\,\mu$m. Later passband experiments distinguished measured photometric radius from the physical reference radius.
+
+\subsection{Neural density estimators}
+The initial model combined a bulk-measurement MLP with a one-dimensional spectral CNN. Their joined context conditioned a five-component, full-covariance Gaussian mixture:
+\begin{equation}
+q_\phi(u\mid x)=\sum_{k=1}^{5}\pi_k(x)\mathcal{N}\bigl(u;\mu_k(x),\Sigma_k(x)\bigr).
+\end{equation}
+The weights $\pi_k$ are nonnegative and sum to one; $\mu_k$ and $\Sigma_k$ are means and covariance matrices. The target $u=T(\theta)$ uses bounded and log-ratio coordinates. Four fractions that sum to one have only three independent coordinates. Atmospheric fractions similarly require compositional closure. Inverse transforms produce physical samples; density evaluation in physical coordinates additionally requires the transformation Jacobian.
+
+For twelve-target experiments, MDNs were compared with conditional neural spline flows. For a data-to-base map $z=g_\phi(u;x)$,
+\begin{equation}
+q_\phi(u\mid x)=p_0(g_\phi(u;x))\left|\det\frac{\partial g_\phi}{\partial u}\right|.
+\end{equation}
+The determinant accounts for local volume changes. The later spline estimator used six transforms, two coupling passes, eight spline bins and hidden layers of width 128; earlier pilots differed. Encoder alternatives were a CNN, a complete-vector MLP and an MLP separating continuum and spectral shape. These comparisons tested representation choices, not an equal-capacity or equal-compute architecture benchmark.
+
+Training minimized conditional negative log likelihood,
+\begin{equation}
+\mathcal{L}(\phi)=-\mathbb{E}_{p(\theta,x)}\log q_\phi(T(\theta)\mid x),
+\end{equation}
+using minibatches, AdamW and validation checkpoint selection. Later follow-ups also used scheduling and gradient clipping. The reported fits were principally prior-simulation conditional-density training; an available sequential-NPE adapter does not establish that multi-round proposal-corrected training was performed.
+
+\subsection{Evaluation and safeguards}
+I measured mean absolute error (MAE), posterior interval contraction, nominal interval coverage, SBC ranks, and predictive agreement. SBC repeatedly simulates a known truth and observation, then compares truth with posterior draws. Uniform ranks are expected under the corresponding correct inference procedure, with finite-sample qualifications. Coverage close to nominal is necessary but does not alone establish conditional accuracy or correct dependence among targets.
+
+The follow-up coordinate rule required coverage errors no larger than five percentage points, marginal ranks within family-wise Dvoretzky--Kiefer--Wolfowitz bands, and eight random-point checks at $0.05/8$. Pair classifiers and observation-defined subgroups supplied additional checks. A classifier two-sample test (C2ST) near chance suggests indistinguishability at its available power, not proof of equality. The prior itself can pass global ranks while ignoring observations; recovery and conditional comparisons are therefore essential.
+
+Training-only preprocessing, group-safe splits, manifests and checksums were used to control leakage and provenance. An early truth-derived-error leakage issue was corrected before Presentation 2: error bars proportional to the unknown true mass/radius could leak the target. Constant signal-to-noise ratios were also not informative features. The network instead used declared observation/precision inputs; likelihood-only truth-derived quantities were withheld from its input.
+
+\section{Dataset and Experimental Setup}
+\subsection{Course progression and experimental cohorts}
+Table~\ref{tab:history} summarizes the stages. Counts are execution records, not independent hypothesis confirmations. Three initialization seeds often share the same dataset, and nested learning curves reuse examples.
+\begin{table*}[t]
+\centering\small
+\caption{Chronology reconstructed from the archived code, presentations and result manifests.}\label{tab:history}
+\begin{tabular}{p{0.13\textwidth}p{0.39\textwidth}p{0.40\textwidth}}
+\toprule
+Stage & Work completed & Interpretation and next decision\\\midrule
+Aug.--early Oct. & Analytic simulator, leakage/constraint corrections, three two-target MDNs; five native pRT demonstration spectra by Presentation 2 (6 Oct.). & Useful PoC recovery; neither strict calibration nor a trained pRT retrieval was established.\\
+26 Oct. & 25,000 paired native/analytic simulations; 21 twelve-target fit records; nested 2k/5k/10k/20k pRT learning curve; 12 analytic Dynesty reference attempts. & Some analytic flows met the coordinate rule; native inference and repeated reference agreement remained problematic.\\
+27 Oct. and follow-up & 33 additional flows, three encoders, lower-dimensional controls, five seed mixtures, physical audit, compact-prior bulk/joint comparison; grid and importance checks. & Atmospheric MAE improved, but full posterior calibration failed; structural and scaling defects became explicit.\\
+29 Oct. & 17 K2-18 b forward fits across three reductions, nuisance sensitivity and illustrative interior inversions. & Real-spectrum compatibility and nonuniqueness; no deployed calibrated neural posterior.\\
+12--20 Nov. & Consolidated evidence/source review, scientific poster and explanation; separate Vasist reproduction prepared and launched. & Reframed the next step as faithful individual base-paper reproduction before coupling.\\
+20 Nov.--10 Dec. & Paper-scale Vasist generation, CPU training and initial evaluation; partial 30-rank MultiNest retrieval. & Neural results available; run stopped before the submission deadline; reference comparison remains incomplete.\\\bottomrule
+\end{tabular}
+\end{table*}
+
+The analytic PoC had three independent datasets of 10,000 simulations (seeds 42--44), each with 7,000 training, 1,500 validation and 1,500 test examples. It inferred interior water mass fraction and atmospheric $\log_{10}$ water volume mixing ratio (VMR). Its broad Gaussian opacity templates were analytic, not pRT.
+
+The October native study used twelve target coordinates. The original full-$R_{10}$ cohort had 20,000 training, 3,000 validation and 2,000 fresh final examples. Two- and three-unknown atmospheric controls each used 10,000 training, 1,500 validation, 1,000 development and 1,500 fresh final spectra. Other quantities were fixed by control design; these controls were not nuisance-marginal full retrievals.
+
+A separately declared compact physical prior produced 17,168 training, 2,593 validation and 1,724 final cases. The same restriction was used for all splits and both bulk/joint conditions. Controls/original encoders were selected by mean validation NLL; the compact study fixed its complete-vector encoder by design. Final cases were not used to choose the restriction or a favorable initialization.
+
+\subsection{Real observations}
+The primary CDS K2-18 b table had 167 observations. FIREFLy and exoTEDRF alternatives retained 214 and 217 bins after full-bin wavelength-support checks. These are alternative reductions of the same transits, not independent observations to multiply together. Native pRT spectra were integrated at actual finite bins; noisy observations were not interpolated into the training grid.
+
+The forward fits used a mass constraint of $8.63\pm1.35$ Earth masses, a default fixed stellar radius of $0.4445$ solar radii, a two-piece quadratic approximation for asymmetric errors, independent spectral-bin errors, and penalized instrument offsets. These are approximations. Instrument offsets were profiled, not marginalized. The old neural training mass range ended at eight Earth masses, and its layout and noise contract also differed, preventing justified direct deployment.
+
+\subsection{Separate Vasist reproduction}
+The reproduction used a pRT 3 port of a 16-parameter, 379-bin emission-spectrum model. Parameters covered elemental ratios/metallicity, quench pressure, cloud abundance/scattering controls, gravity, radius and temperature-profile coordinates. The paper's residual MLP and neural autoregressive flow motivated a dedicated estimator, distinct from the earlier twelve-target spline model.
+
+The run attempted 12 million spectra with 30 CPU workers. A seeded permutation assigned 90/9/1 percent train/validation/test labels before failure filtering; only valid rows entered training. Generation failures were retained in an audit. Neural training ran on CPU with eight Torch threads, batch size 2,048, 1,024 updates per training epoch and 256 validation minibatches, with noise regenerated during training. AdamW began at $10^{-3}$, with plateau-based halving down to $10^{-6}$ and gradient clipping. An ``epoch'' here is a fixed count of resampled minibatches, not exactly one pass through every training row.
+
+The noise default followed the released implementation, $\sigma=1.25754\times10^{-17}$ W m$^{-2}\,\mu$m$^{-1}$, rather than the differing printed value audited in the paper. Flux and noise were scaled consistently by $10^{16}$. Actual returned wavelengths were preserved. Original pRT 2.3.6 versus local 3.4.0, updated opacity/cloud tables, and old versus current flow implementations prevent claiming numerical identity with the publication.
+
+\section{Results}
+\subsection{Analytic PoC and the native-model expansion}
+The three PoC fits improved interior-water MAE relative to a prior-median baseline by 26.9\%, 25.3\% and 24.5\%; atmospheric log-water improvements were 29.2\%, 23.7\% and 28.9\%. Pooled nominal 68\% coverage was 67.82\% and 68.13\% for the two targets. The permissive initial gate was met, but rank-shape issues remained. Thus the PoC established a working conditional inference pipeline in a toy problem, not validated planetary composition inference.
+
+The October 26 expansion recorded 15 MDNs and six flows; October 27 added 33 flows. Including the PoC, there were 57 recorded pre-Vasist neural fits. Five later equal-weight seed mixtures were combinations of trained networks, not five new fits. Three analytic flow estimates met the October 26 coordinate rule, while pRT flow and MDN results did not establish calibrated native inference. Larger nested training subsets did not remove the need for diagnostics.
+
+\subsection{Matched spectral contribution}
+\begin{table}[t]
+\centering\small
+\caption{Corrected compact-prior comparison on 1,724 fresh cases. Lower MAE is better.}\label{tab:ablation}
+\begin{tabular}{@{}lrr@{}}
+\toprule
+Target & Bulk only & Bulk + spectrum\\\midrule
+Atmospheric log-water (dex) & 1.380 & 0.9872\\
+Interior-water fraction & 0.1604 & 0.1567\\\bottomrule
+\end{tabular}
+\end{table}
+Spectra reduced atmospheric MAE by about 28.4\% versus bulk-only inference (Table~\ref{tab:ablation}). The paired reduction was $0.3924$ dex, with an unadjusted test-case bootstrap interval $[0.3470,0.4368]$. Interior-water improvement was small: $0.00374$ in mass fraction for the mixture, and two of three single-seed intervals included zero. These intervals measure case variation on shared final cases, not independently regenerated training-population variation. Without a continuum-only baseline, the gain cannot be attributed uniquely to molecular spectral shape.
+
+The full joint mixture nevertheless failed the global coordinate diagnostic: maximum rank deviation $0.0443$ exceeded its simultaneous limit $0.0423$. Of 38 follow-up estimates, four met the complete coordinate rule. The selected three-dimensional control mixture met it globally, yet three of four exploratory mean-depth subgroups flagged discrepancies. These results show why global coverage, lower MAE or a successful reduced control should not be presented as full posterior validation.
+
+\subsection{Physical and numerical diagnosis}
+The original training population contained 478/20,000 spectra with mean transit depth above 100\% stellar coverage; 529 had at least one such bin. Typical wavelength-wise standardization scale was dominated by extremes: the median scale changed from approximately $2.82\times10^7$ ppm to 1,719 ppm in the separately restricted compact population. This demonstrated a physical-domain and conditioning defect, not the sole proven cause of every calibration failure. Finite native outputs could still conceal invalid hydrostatic profiles.
+
+Four interior/age coordinates affected observations only through $R_{10}$. The resulting local Jacobian had rank at most one. Native finite-difference checks at three cases and two step sizes were consistent with that structure. Numerical re-anchoring checks were small (maximum native differences 0.0133 and 0.0368 ppm in two boundary tests), but numerical consistency did not validate the surrogate's physical boundary.
+
+Reference calculations also needed scrutiny. Native fine/coarse grid checks met the declared resolution safeguard in three of six comparisons: the two-dimensional grids were more stable than the three-dimensional ones. Native importance checks used 8,192 proposal evaluations and met a repeat-stability safeguard in three of four fixed cases. Neither approach produced a trusted full nuisance-marginal pRT reference. Inconsistent reference repeats could not be used as unquestioned ground truth against the neural model.
+
+\subsection{K2-18 b compatibility tests}
+Seventeen local forward fits used 2,502 valid native calls; 15 reported solver-success flags. The best original CDS start attained spectral $\chi^2/N=1.275$ and 88.0 ppm RMS residual. This is per-bin $\chi^2$, not reduced $\chi^2$ after counting fitted degrees of freedom.
+
+Best attained methane VMRs were approximately 1.7\%, 5.9\% and 6.7\% for CDS, FIREFLy and exoTEDRF. Near-boundary temperature solutions and start-dependent water abundances remained. Fifteen fixed-composition/age interior compatibility attempts yielded six examples within the chosen envelope-fraction range. Their radius agreement illustrated nonunique compatible interiors, not an interior posterior or measured water inventory. These optimization fits were not new neural training runs, and the spectral comparison did not establish molecular detection significance.
+
+\subsection{Vasist: pilot, full-scale run and stop}
+The November engineering pilot produced 2,000/2,000 simulated spectra but had severe inverse-model failures: 69.5\% of 1,024 posterior draws lay outside the prior, only 34/128 predictive attempts were valid, and 20 coverage cases were insufficient. Its narrow surviving predictive bands could not establish accuracy. This justified scaling and diagnosis rather than treating the pilot as a result reproducing the paper.
+
+The paper-scale run changed that status materially (Table~\ref{tab:vasist}). Generation finished on 2 December and neural training on 8 December (India time). Training ended at zero-indexed epoch 962 when the learning rate reached its lower bound; the best evaluation checkpoint was epoch 929. Best validation NLL was $-0.77896$. Negative density NLL is possible and is not itself an error; its value depends on coordinates and scaling.
+\begin{table}[t]
+\centering\small
+\caption{Vasist artifacts available when computation ended on 10 December 2026.}\label{tab:vasist}
+\begin{tabular}{p{0.57\columnwidth}r}
+\toprule
+Quantity & Recorded result\\\midrule
+Attempted spectra & 12,000,000\\
+Successful spectra & 11,998,588\\
+Failed spectra & 1,412\\
+Last / best evaluation epoch & 962 / 929\\
+Benchmark posterior draws & 30,740\\
+Draws outside prior & 1.496\%\\
+Valid predictive attempts & 252 / 256\\
+Coverage cases / draws per case & 1,000 / 1,024\\
+Maximum coverage deviation & 0.026\\
+Completed MultiNest comparison & No\\\bottomrule
+\end{tabular}
+\end{table}
+Generation took about 12.3 days wall time. The training stage took approximately 5.6 days, and initial evaluation about 4.6 hours. The trained model's benchmark sampling took about 550 seconds for 30,740 draws on this local CPU configuration; this is not a like-for-like speed comparison with the publication's GPU timing.
+
+The new model produced 252/256 valid predictive spectra, with all four recorded failures caused by prior-support violations. The 1.496\% out-of-prior fraction is much smaller than the pilot's, but remains a defect for a strictly bounded target prior. The 1,000-case coverage result has maximum deviation 0.026. Its parameterization-dependent density-rank diagnostic and finite sample size must be considered; no separate simultaneous-calibration acceptance claim is made here.
+
+Available outputs include posterior/temperature-profile plots, predictive spectra, a cloudless counterfactual and coverage curves (Appendix~\ref{app:vasist}). MultiNest used 4,000 live points, efficiency 0.8 and local evidence tolerance 0.5 on 30 MPI ranks. At the last pre-stop status check it had accumulated about 1.68 million likelihood evaluations over approximately 2.6 days. The run was stopped on 10 December before the reference comparison completed; partial state was preserved. The final neural--MultiNest comparison therefore was not produced, and intermediate nested-sampling files are not treated as converged reference samples.
+
+\section{Analysis and Limitations}
+\subsection{What the project learned from failure}
+The original aim combined an approximate interior model, an atmosphere simulator and a flexible inverse estimator before either physical component had been separately reproduced. A posterior discrepancy could therefore arise from physical domain, observation definition, preprocessing, density estimation or inadequate reference calculations. The sequence of controls and audits narrowed these issues without pretending to identify one universal failure mechanism.
+
+A particularly important structural observation follows by the chain rule. For four interior/age coordinates $\theta_{\rm int}$ entering only through one radius,
+\begin{equation}
+\frac{\partial x}{\partial\theta_{\rm int}}=
+\frac{\partial x}{\partial R_{10}}
+\frac{\partial R_{10}}{\partial\theta_{\rm int}}.
+\end{equation}
+The product has rank at most one, so rank--nullity leaves at least three locally invisible directions. This is a local, model-dependent statement; extra observables or a different forward model may change it. Prior-conditioned marginal water constraints can still update. Non-identifiability explains broad or correlated true posteriors, but does not excuse an incorrect learned posterior.
+
+The practical response was to use the accumulated simulation and neural-inference experience on a published atmospheric benchmark. This made architecture, prior conventions, simulator settings and reference requirements more explicit. The Vasist effort has now reached a full-size modern-port training run, but its version differences and interrupted reference comparison mean it is still a methodological reproduction in progress.
+
+\subsection{Physics, data and uncertainty limitations}
+The interior surrogate is not a pressure-matched EOS/evolution model. Common radius does not enforce common water inventory, chemical equilibrium between layers or a consistent thermal history. Hydrostatic and opacity-domain flags require physical scrutiny even when pRT returns finite values. Restricting a prior changes the question being answered and must be applied consistently, not silently chosen after favorable test scores.
+
+Both real-data and synthetic observation models omit some stellar uncertainty, correlated noise, throughput and reduction systematics. The reduced-control problems fix nuisances by design, whereas a real retrieval must propagate them. A good spectrum fit does not show that composition is unique or that a posterior is calibrated. Extrapolating beyond training support, or beyond a surrogate's published regime, is particularly unsafe for scientific interpretation.
+
+The Vasist generation failure rate was approximately 0.0118\%. Even a small rejection rate can alter the effective prior if failures cluster in parameter space; this needs measurement rather than assumption. Updated opacity/cloud data, pRT APIs and flow implementations also change the reproduction target. The original noisy event, trained state and full simulation arrays were not supplied with the downloaded source. Reproducing a saved reference image is different from recomputing the underlying numerical result.
+
+\subsection{Computational and reproducibility lessons}
+CPU oversubscription was controlled with per-process numerical thread limits and explicit worker caps. No functioning CUDA driver was available for the documented run, despite an attempted GPU environment. Persistent stage logs, failure records and resumable optimizer/RNG checkpoints made long CPU experiments auditable. The course folder accumulated frozen source snapshots and presentation packages; the accompanying repository separates executable source, recorded evidence and the report rather than copying environments or generated simulation arrays.
+
+Historical tests and checksums are software evidence, not independent scientific experiments. Bootstrap intervals on shared cases, seed mixtures and alternative reductions must not be counted as independent replications. The report consequently distinguishes completed execution, diagnostic acceptance and faithful paper reproduction throughout.
+
+\section{Conclusion}
+Spectra improved atmospheric point recovery beyond mass and radius in the corrected synthetic comparison. Interior-water improvement was small, and the full joint posterior still failed calibration. The course contribution is therefore an implemented and audited simulation-based inference pipeline, a controlled spectral-information experiment, and a diagnosis of statistical and physical obstacles to coupling; it is not a validated exoplanet composition retrieval.
+
+The calibration failure led to a more disciplined next step: reproducing Vasist et al.'s atmospheric model before integrating it with a reproduced interior model. The paper-scale atmospheric training and initial evaluation are complete, while the interrupted MultiNest comparison and version-equivalence checks remain unfinished. Despite the course ending, I plan to continue reproducing Baumeister and Tosi's ExoMDN interior work, complete the atmospheric reference comparison, reconcile pressure and composition boundaries, and only then train and freshly calibrate a coupled estimator. Those continuing tasks are not claimed as completed course results.
+
+\section*{Acknowledgements}
+I acknowledge the course instructor's guidance, the authors of the base papers and their released implementations, public spectral data providers, and the maintainers of pRT, PyTorch, Zuko, Lampe, sbi, Dynesty and MultiNest. AI-assisted coding, debugging, documentation and report preparation were used during this project. Scientific claims in this report are tied to saved outputs and retain negative results and incomplete stages; the code package preserves upstream attribution.
+
+\begin{thebibliography}{12}
+\footnotesize
+\bibitem{vasist} M. Vasist et al., ``Neural posterior estimation for exoplanetary atmospheric retrieval,'' A\&A 672, A147, 2023. \url{https://arxiv.org/abs/2301.06575v2}.
+\bibitem{exomdn} P. Baumeister and N. Tosi, ``ExoMDN: Rapid characterization of exoplanet interior structures with machine learning,'' A\&A 676, A106, 2023. doi:10.1051/0004-6361/202346216.
+\bibitem{prt} P. Molli\`ere et al., ``petitRADTRANS: A Python radiative transfer package for exoplanet characterization and retrieval,'' A\&A 627, A67, 2019. doi:10.1051/0004-6361/201935470.
+\bibitem{talts} S. Talts et al., ``Validating Bayesian inference algorithms with simulation-based calibration,'' arXiv:1804.06788, 2018.
+\bibitem{lopez} E. D. Lopez and J. J. Fortney, ``Understanding the mass--radius relation for sub-Neptunes: Radius as a proxy for composition,'' ApJ 792, 1, 2014. doi:10.1088/0004-637X/792/1/1.
+\bibitem{heng} K. Heng and D. Kitzmann, ``The theory of transmission spectra revisited,'' MNRAS 470, 2972, 2017. \url{https://arxiv.org/abs/1702.02051}.
+\bibitem{dynesty} J. S. Speagle, ``dynesty: A dynamic nested sampling package for estimating Bayesian posteriors and evidences,'' MNRAS 493, 3132, 2020.
+\bibitem{multinest} F. Feroz, M. P. Hobson and M. Bridges, ``MultiNest: An efficient and robust Bayesian inference tool for cosmology and particle physics,'' MNRAS 398, 1601, 2009.
+\bibitem{stevenson} K. B. Stevenson et al., ``K2-18b Does Not Meet the Standards of Evidence for Life,'' AJ 170, 257, 2025. doi:10.3847/1538-3881/ae0338.
+\bibitem{schmidt} T. Schmidt et al., ``A Comprehensive Reanalysis of K2-18 b's JWST NIRISS+NIRSpec Transmission Spectrum,'' 2025. \url{https://arxiv.org/abs/2501.18477}.
+\end{thebibliography}
+
+\clearpage
+\onecolumn
+\appendix
+\section{Recorded experiments and diagnostic definitions}
+The accompanying \texttt{results/} directory contains the small result tables and run metadata used in the report. Original experiments are not rerun merely to build this document. Figure paths and SHA256 hashes are recorded in \texttt{report/figure\_sources.json}. Archived plots retain their original labels and problem-specific priors; a plot from a reduced control is not a full twelve-target result. The stopped run's status is recorded separately from its successful neural-training stage.
+
+For a target $j$, $\mathrm{MAE}_j=N^{-1}\sum_i|\hat\theta_{ij}-\theta_{ij}^{\rm true}|$. PoC percentage improvement is $100(1-\mathrm{MAE}_{\rm model}/\mathrm{MAE}_{\rm prior})$. In the compact ablation, the reported percentage compares joint against bulk-only instead. One dex is a factor of ten in base-10 logarithm, while an absolute mass-fraction error is not a relative percent error. Posterior contraction compares interval widths against the prior baseline, and must be read together with coverage. A narrower wrong interval is not better uncertainty inference.
+
+The Vasist coverage plot uses density-rank/HPD-style coverage in the latent training coordinates, not the earlier marginal coordinate-rule protocol. Highest-posterior-density regions depend on parameterization. Central 68.3\%, 95.5\% and 99.7\% predictive bands are probability summaries, not proof of repeated-simulation coverage; pointwise bands are not automatically simultaneous full-spectrum bands. The figure containing a cloudless counterfactual changes the atmosphere under posterior draws and is an explanatory model calculation, not an independent observation.
+
+\begin{table}[h]
+\centering\small
+\caption{Source map for review and reproduction. Large simulation data and model weights remain in the original workspace.}
+\begin{tabular}{lll}
+\toprule
+Repository path & Contents & Use\\\midrule
+\texttt{coupled/} & Python package, scripts, configs, tests & Analytic PoC and October neural experiments\\
+\texttt{real\_case/data/} & Public observations and reduction tables & Inputs for K2-18 b analysis\\
+\texttt{vasist/} & Modern port, upstream code, tests and audit & Atmospheric reproduction workflow\\
+\texttt{results/course/} & CSV tables, diagnostics and run metadata & Verify reported historical metrics\\
+\texttt{results/vasist/} & Training config/loss, evaluation and stop records & Verify December run status\\
+\texttt{report/} & This source, figures and build script & Compile the submitted report\\\bottomrule
+\end{tabular}
+\end{table}
+
+\section{From the original pipeline to the controlled study}
+\begin{figure}[h]\centering\includegraphics[width=.90\textwidth,height=.48\textheight,keepaspectratio]{flowchart.pdf}
+\caption{Archived model-building flowchart. It records the simulator, observation encoding, density estimation and diagnostic stages of the October study; the separate Vasist benchmark uses a different spectrum type and architecture.}\end{figure}
+\clearpage
+\begin{figure}[!ht]\centering\includegraphics[width=.74\textwidth,height=.36\textheight,keepaspectratio]{poc.pdf}
+\caption{Three analytic PoC runs. Bars show MAE reduction relative to the prior baseline for two targets. These simplified spectra are not native pRT retrievals.}
+\vspace{.4cm}\includegraphics[width=.90\textwidth,height=.40\textheight,keepaspectratio]{learning_curve.pdf}
+\caption{Archived pRT learning curve over nested training sizes. Increasing data is an experiment in scaling, not evidence that calibration was repaired.}\end{figure}
+\clearpage
+\begin{figure}[!ht]\centering\includegraphics[width=.94\textwidth,height=.40\textheight,keepaspectratio]{encoder.pdf}
+\caption{Encoder validation comparisons. Validation guided selection; differences span representations and capacities, so they are not an equal-compute architecture ranking.}
+\vspace{.3cm}\includegraphics[width=.94\textwidth,height=.40\textheight,keepaspectratio]{compact.pdf}
+\caption{Corrected passband/compact-prior bulk--joint experiment. Atmospheric point recovery improves more clearly than interior-water recovery; calibration failure is still reported separately.}\end{figure}
+\clearpage
+\section{Failure diagnosis and uncertainty checks}
+\begin{figure}[!ht]\centering\includegraphics[width=.95\textwidth,height=.40\textheight,keepaspectratio]{calibration.pdf}
+\caption{Fresh rank diagnostics across reduced and full experiments. A rank-band comparison is one part of the diagnostic rule; subgroup behavior and joint checks matter too.}
+\vspace{.3cm}\includegraphics[width=.95\textwidth,height=.40\textheight,keepaspectratio]{physical.pdf}
+\caption{Training-only physical-domain and scaling audit. The unrestricted population includes extreme spectra; the compact population is a separately defined problem, not silent test-result filtering.}\end{figure}
+\clearpage
+\begin{figure}[!ht]\centering\includegraphics[width=.94\textwidth,height=.40\textheight,keepaspectratio]{identifiability.pdf}
+\caption{Interior identifiability diagnosis. Four coordinates acting through one radius leave at least three local null directions under the implemented observation map.}
+\vspace{.3cm}\includegraphics[width=.94\textwidth,height=.40\textheight,keepaspectratio]{control_predictive.pdf}
+\caption{Native posterior-predictive checks for fixed lower-dimensional control cases. Six illustrative cases do not establish full-model predictive calibration.}\end{figure}
+\clearpage
+\section{Real-data compatibility and reduction sensitivity}
+\begin{figure}[!ht]\centering\includegraphics[width=.94\textwidth,height=.39\textheight,keepaspectratio]{k218.pdf}
+\caption{K2-18 b finite-bin forward-model fit. These are optimized physical predictions, not a trained neural posterior or a molecular detection significance.}
+\vspace{.3cm}\includegraphics[width=.94\textwidth,height=.39\textheight,keepaspectratio]{reductions.pdf}
+\caption{Alternative reductions of the same underlying transits yield different fitted compositions. They are not independent planets or independent observations to combine without accounting for dependence.}\end{figure}
+\clearpage
+\begin{figure}[!ht]\centering\includegraphics[width=.94\textwidth,height=.75\textheight,keepaspectratio]{interiors.pdf}
+\caption{Illustrative compatible interiors at a common fitted radius. These surrogate solutions demonstrate degeneracy and do not constitute posterior probabilities or a physical ExoMDN reproduction.}\end{figure}
+\clearpage
+\section{Available paper-scale Vasist results}\label{app:vasist}
+The following figures are from \texttt{results/paper}, not the November compact pilot. They use the best neural checkpoint at epoch 929. No completed MultiNest overlay was available when the run was stopped. Any visual similarity to the benchmark is a diagnostic, not a claim to reproduce the published posterior numerically.
+\begin{figure}[h]\centering\includegraphics[width=.96\textwidth,height=.63\textheight,keepaspectratio]{vasist_fig02_corner_and_PT.pdf}
+\caption{Paper-scale neural posterior and temperature--pressure summaries. Correlated and weakly constrained directions remain visible. The reference retrieval was incomplete; these distributions therefore lack a finished independent MultiNest comparison.}\end{figure}
+\clearpage
+\begin{figure}[!ht]\centering\includegraphics[width=.95\textwidth,height=.39\textheight,keepaspectratio]{vasist_fig03_posterior_predictive.pdf}
+\caption{Paper-scale posterior-predictive emission spectrum: 252/256 attempted forward draws were valid. Bands condition on valid draws, which must be considered alongside prior-support violations.}
+\vspace{.4cm}\includegraphics[width=.95\textwidth,height=.39\textheight,keepaspectratio]{vasist_fig04_cloudless_counterfactual.pdf}
+\caption{Cloudless counterfactual from the trained model's posterior draws. It probes the forward effect of removing clouds, not an independently fitted cloud-free posterior.}\end{figure}
+\clearpage
+\begin{figure}[!ht]\centering\includegraphics[width=.94\textwidth,height=.70\textheight,keepaspectratio]{vasist_fig05_coverage.pdf}
+\caption{Density-rank coverage on 1,000 held-out simulated cases with 1,024 draws per case. Maximum reported deviation is 0.026. Finite posterior Monte Carlo, pointwise versus simultaneous uncertainty, coordinate choice and support violations prevent reading this as an unconditional validation claim.}\end{figure}
+\clearpage
+\section{Training history of the full-size atmospheric estimator}
+\begin{figure}[!ht]\centering\includegraphics[width=.92\textwidth]{vasist_training.pdf}
+\caption{Saved neural training and validation history for the Vasist modern port. The vertical marker identifies the best checkpoint used for evaluation. The displayed vertical range emphasizes late training; large initial losses are outside this range. An epoch is a fixed number of sampled minibatches, not a full pass through the dataset.}
+\end{figure}
+\section{Submission and continuing-work checklist}
+Completed course work comprises the analytic PoC, source/test infrastructure, October native experiments and diagnostics, physical/identifiability audits, observational forward fits, presentations/poster, and the subsequently completed full-size Vasist neural run. The supplementary repository includes source attribution, environment specifications, small recorded results and this report's figures. It excludes software environments, downloaded opacity databases, large simulation arrays and checkpoints from Git tracking.
+
+The atmospheric run was deliberately stopped for this submission. Its last and best checkpoints, simulation database and partial nested-sampling state remain in the original \texttt{mlwork1/Vasist} directory. Resuming requires checking the native MultiNest resume configuration; the partial samples should not be presented as a finished benchmark. Completing a reference comparison is a future computation, not a formatting task.
+
+Continuing work after the course will (i) finish and audit the Vasist comparison, including simulator-version differences and support leakage; (ii) reproduce Baumeister and Tosi's interior model and its tests; (iii) explicitly define pressure, radius, composition and thermal connections; and (iv) regenerate a matched coupled training population and rerun recovery, conditional calibration, support and reference checks. No real-planet water inventory or coupled-model validity is inferred before those steps.
+\end{document}

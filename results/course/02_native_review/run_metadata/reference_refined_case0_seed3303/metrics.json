@@ -1,0 +1,18 @@
+{
+  "analytically_marginalized_coordinates": [
+    "kappa_ir",
+    "gamma"
+  ],
+  "case": 0,
+  "contract": "Same selected prior and likelihood; two inactive coordinates integrated exactly; every active nuisance remains free",
+  "design_sha256": "ff4d08a60ca21cf0d9934de6f46acb8d4b651b282622070c8a778f0b9ab894f8",
+  "effective_samples": 7905.9409380796815,
+  "logz": -594.2016691155659,
+  "logzerr": 0.10418612721984959,
+  "ncall": 1220970,
+  "nlive": 1500,
+  "numerically_sampled_dimensions": 11,
+  "random_slices": 10,
+  "seconds": 528.9099691390293,
+  "seed": 3303
+}

@@ -1,0 +1,30 @@
+{
+  "case": 0,
+  "caveat": "Finite native-grid quadrature, resolution tested, known-by-design control nuisances only",
+  "final_row": 12500,
+  "grid_maximum_quantile_change": 0.005971166288088192,
+  "grid_resolution_pass": true,
+  "grid_shape": [
+    129,
+    129
+  ],
+  "network_vs_grid": {
+    "c2st": 0.5839885222381636,
+    "energy": 0.005015646104188615,
+    "fold_std": 0.02599111227256301,
+    "n_each": 512
+  },
+  "problem": "control2",
+  "reference_repeat": {
+    "c2st": 0.502,
+    "energy": 0.00046882019752050863,
+    "fold_std": 0.02266053838724932,
+    "n_each": 1000
+  },
+  "resolution_comparison": {
+    "c2st": 0.5175,
+    "energy": 0.0003005854505231942,
+    "fold_std": 0.010839741694339395,
+    "n_each": 1000
+  }
+}

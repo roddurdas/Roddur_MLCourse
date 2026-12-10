@@ -1,0 +1,53 @@
+{
+  "active_bins": 56,
+  "boundary_parameters": [
+    "Teq_parameter_K"
+  ],
+  "calls": 221,
+  "chi2_per_bin": 0.9999241534411086,
+  "interpretation": "Local profiled fit; no posterior, uncertainty interval, evidence, or detection significance.",
+  "invalid_calls": 0,
+  "log10_CH4_VMR": -0.6862960470430886,
+  "log10_CO2_VMR": -5.986215533691937,
+  "log10_H2O_VMR": -0.9015648613799039,
+  "name": "niriss_only",
+  "objective": 55.9960532949621,
+  "offsets_ppm": [
+    0.0,
+    0.0
+  ],
+  "optimality": 0.0686891693317039,
+  "optimizer_message": "`ftol` termination condition is satisfied.",
+  "optimizer_status": 2,
+  "optimizer_success": true,
+  "parameters": {
+    "R10_earth": 2.5638187318134076,
+    "Teq_parameter_K": 260.0000001501238,
+    "log10_CH4_over_H2He": -0.5114428029543917,
+    "log10_CO2_over_H2He": -5.811362289603241,
+    "log10_H2O_over_H2He": -0.726711617291207,
+    "log10_cloud_bar": -2.0,
+    "mass_earth": 8.606589962219738
+  },
+  "physics": {
+    "max_radius_ratio": 1.0235632764942784,
+    "mu": 7.112259019284933,
+    "temperature_max": 506.1075242494854,
+    "temperature_min": 236.4620417499789,
+    "vmr": [
+      0.5682843309807895,
+      0.1002854701730805,
+      0.12543973810656983,
+      1.0322489892747245e-06,
+      0.20592257151045557,
+      6.6856980115387e-05
+    ]
+  },
+  "rms_ppm": 91.38658409066977,
+  "scipy_nfev": 32,
+  "seconds": 124.50505541393068,
+  "setting": {
+    "subset": "niriss"
+  },
+  "spectral_chi2": 55.99575259270208
+}

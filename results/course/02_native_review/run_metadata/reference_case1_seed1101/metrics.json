@@ -1,0 +1,13 @@
+{
+  "case": 1,
+  "caveat": "Rejected radius prior is represented by zero likelihood outside acceptance. Evidence needs the selection constant; the posterior is normalized correctly.",
+  "contract": "All 13 coordinates integrated; identical selected prior and candidate-dependent Gaussian scales",
+  "effective_samples": 2816.999174496565,
+  "logz": -584.1805631659643,
+  "logzerr": 0.254132427372114,
+  "ncall": 656284,
+  "nlive": 400,
+  "seconds": 979.8990622179699,
+  "seed": 1101,
+  "test_row": 23001
+}

@@ -1,0 +1,20 @@
+{
+  "best_epoch": 40,
+  "checkpoint_sha256": "85fbe9dfe0e42b012070f20e599cb9e50d09af6140dd459c3ac393a66c79c7ae",
+  "dimensions": 12,
+  "encoder": "flat",
+  "epochs": 65,
+  "final_test_evaluated": false,
+  "mode": "bulk",
+  "name": "full_band_flat_bulk_seed43",
+  "parameters": 450936,
+  "problem": "full_band",
+  "seconds": 522.3825508480077,
+  "seed": 43,
+  "torch_version": "2.13.0+cu126",
+  "training_device": "cuda",
+  "training_rows": 17168,
+  "validation_nll": 14.881516011028827,
+  "validation_rows": 2593,
+  "validation_unit_nll": -2.0445406466623144
+}

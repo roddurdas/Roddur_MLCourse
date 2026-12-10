@@ -1,0 +1,9 @@
+{
+  "status": "PASS",
+  "default_cia_identifiers": [
+    "H2--H2",
+    "H2--He"
+  ],
+  "n_wavelengths": 2179,
+  "input_data_path": "/home/roddur/mlwork1/midway_presentation_2026-10-05/input_data"
+}

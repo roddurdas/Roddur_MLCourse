@@ -1,0 +1,28 @@
+{
+  "finite_rows": 25000,
+  "opacity_files": [
+    {
+      "path": "/home/roddur/mlwork1/midway_presentation_2026-10-05/input_data/opacities/continuum/collision_induced_absorptions/H2--H2/H2--H2-NatAbund/H2--H2-NatAbund__BoRi.R831_0.6-250mu.ciatable.petitRADTRANS.h5",
+      "sha256": "3aeda771b86c1950dd3326c10f3cf35a38f29e231bfbab706cc3815a780b856b"
+    },
+    {
+      "path": "/home/roddur/mlwork1/midway_presentation_2026-10-05/input_data/opacities/continuum/collision_induced_absorptions/H2--He/H2--He-NatAbund/H2--He-NatAbund__BoRi.DeltaWavenumber2_0.5-500mu.ciatable.petitRADTRANS.h5",
+      "sha256": "221ca62f9008db97f4bb693d03407e5c9da234a848615b640807a073bdefa89d"
+    },
+    {
+      "path": "/home/roddur/mlwork1/midway_presentation_2026-10-05/input_data/opacities/lines/correlated_k/CH4/12C-1H4/12C-1H4__YT34to10.R1000_0.3-50mu.ktable.petitRADTRANS.h5",
+      "sha256": "5bfcfd23b94cb961f8ffd609a6c06f0508c6a1940e001787426da2914ec246d6"
+    },
+    {
+      "path": "/home/roddur/mlwork1/midway_presentation_2026-10-05/input_data/opacities/lines/correlated_k/CO2/12C-16O2/12C-16O2__UCL-4000.R1000_0.3-50mu.ktable.petitRADTRANS.h5",
+      "sha256": "88f93904d3fd1fd4af4f6e5848371a850d212196f3ac0f550e06553f5970786d"
+    },
+    {
+      "path": "/home/roddur/mlwork1/midway_presentation_2026-10-05/input_data/opacities/lines/correlated_k/H2O/1H2-16O/1H2-16O__HITEMP.R1000_0.1-250mu.ktable.petitRADTRANS.h5",
+      "sha256": "ab11eb27fedb2bf98b6f3964f58743a907735e47fa7b1a69c00e54925a2b95cc"
+    }
+  ],
+  "rows": 25000,
+  "seconds": 4027.904621831025,
+  "workers": 7
+}

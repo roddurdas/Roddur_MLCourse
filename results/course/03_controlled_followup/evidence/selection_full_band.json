@@ -1,0 +1,6 @@
+{
+  "candidates": [],
+  "problem": "full_band",
+  "rule": "Declared full-vector encoder for the compact-prior experiment before final tests; not the old-prior validation winner",
+  "selected_encoder": "flat"
+}

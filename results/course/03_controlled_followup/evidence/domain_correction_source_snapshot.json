@@ -1,0 +1,21 @@
+{
+  "recorded_at_utc": "2026-10-27T13:46:48Z",
+  "repository": "/home/roddur/mlwork1/coupled_retrieval",
+  "status": "After declared compact-prior correction, before any fresh posterior evaluation",
+  "supersedes_for_current_sources": "pretest_source_snapshot.json",
+  "reason": "Training-only discovery of physically impossible spectra dominating scaling. Original 27 completed fits unchanged; two unfinished unrestricted band fits retained and stopped. The six corrected band fits use the same restriction on every partition and a declared complete-vector encoder.",
+  "sha256": {
+    "scripts/rescue_experiments.py": "2789f236a5fff14630281e2bf44bff3cd0d985e348d6a6bb5fdbf579eab728bc",
+    "scripts/rescue_training.py": "ce8b119eea66de1680d1ecfbe77721e342f2862ca5c1bba31ca74c04fa8f669c",
+    "scripts/rescue_analysis.py": "a5ef6ce5dba670c43e34d3f55e40c8271154443319d4ae544a61e019d12b65d2",
+    "scripts/run_rescue_queue.py": "3a65fe6b4edcb8f5c1289ff3c809585be5ae0cc739836a8c75db555b03eb1ad4",
+    "scripts/prepare_compact_domain.py": "45293e68982f1b47d9e4624ff2931fe228365a61aacbe02d6877bf586b16f332",
+    "coupled_retrieval/data/rescue_model.py": "c4299c4d5ca5d6f85db234e123e9ea6197c9d1eb64ae277f0c8cd9d67a139297",
+    "coupled_retrieval/data/review_model.py": "7eeeeb354bdd1cdb00d4cb99757de3af191bb23bcf0f62e02464d14e4e0db681",
+    "scripts/run_review_study.py": "47ad4697030fd2b916086d30d2da8ce0df27b98e8c99fd7d8e5e9937150d1657"
+  },
+  "plan_sha256": "2187a7d8ddd691b85ff807c3df1640db289767bdf233572358573fc4decddd65",
+  "amendment": "COMPACT_PRIOR_AMENDMENT.md",
+  "final_posterior_evaluations_so_far": 0,
+  "note": "Presentation and packaging may change for clarity. Any subsequent numerical fix must be separately documented. Original snapshot retained for audit."
+}

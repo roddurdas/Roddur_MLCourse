@@ -1,0 +1,8 @@
+{
+  "baseline_best": "baseline_start1",
+  "fits": 11,
+  "scientific_scope": "Profile-fit compatibility pilot, not validated retrieval",
+  "status": "fits_complete",
+  "wall_seconds": 323.3612318660598,
+  "workers": 4
+}

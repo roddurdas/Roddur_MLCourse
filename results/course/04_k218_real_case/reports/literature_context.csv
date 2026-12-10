@@ -1,0 +1,4 @@
+run,log10_CH4_VMR,difference_from_Madhusudhan2023_median_dex,inside_Schmidt2025_reported_1sigma_range,interpretation
+baseline_start1,-1.7719444284910308,-0.03194442849103085,True,Point fit versus published posterior summary; unmatched physical assumptions and data treatments; not accuracy or statistical tension
+FIREFLy_start0,-1.2259333892531716,0.5140666107468284,True,Point fit versus published posterior summary; unmatched physical assumptions and data treatments; not accuracy or statistical tension
+exoTEDRF_start0,-1.1734496089199147,0.5665503910800853,True,Point fit versus published posterior summary; unmatched physical assumptions and data treatments; not accuracy or statistical tension

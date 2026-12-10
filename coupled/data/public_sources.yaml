@@ -1,0 +1,15 @@
+schema_version: 1
+sources:
+  k218b_jwst_stevenson2025:
+    title: "K2-18 b JWST NIRISS/SOSS and NIRSpec/G395H transit spectrum"
+    data_url: "https://cdsarc.cds.unistra.fr/ftp/J/AJ/170/257/fig4.dat"
+    catalog_url: "https://cdsarc.cds.unistra.fr/viz-bin/ReadMe/J/AJ/170/257?format=html&tex=true"
+    article_doi: "https://doi.org/10.3847/1538-3881/ae0338"
+    observation_doi: "https://doi.org/10.17909/gka1-z164"
+    citation: "Stevenson et al. 2025, The Astronomical Journal, 170, 257"
+    license: "CC-BY-4.0"
+    parser: "cds_aj_170_257_fig4"
+    # CDS does not publish a digest in its catalogue metadata. This digest was
+    # observed from, parsed, and archived with provenance on 2026-08-23; it pins
+    # this repository to those exact upstream bytes and detects later changes.
+    sha256: "d4d8d24a58e7736440b3edc2e4870d108a292d4d0843a94ce8627db23546cd56"

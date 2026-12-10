@@ -1,0 +1,28 @@
+{
+  "command": "train",
+  "data": "data/paper/spectra.h5",
+  "out": "runs/paper",
+  "device": "cpu",
+  "threads": 8,
+  "epochs": 1024,
+  "steps": 1024,
+  "validation_steps": 256,
+  "batch_size": 2048,
+  "seed": 20261120,
+  "sigma": 1.25754e-17,
+  "compact": false,
+  "resume": false,
+  "data_identity": {
+    "samples": 12000000,
+    "seed": 20261120,
+    "resolution": 400,
+    "input_data": "/home/roddur/mlwork1/Vasist/data/input_data",
+    "bins": 379,
+    "backend": "petitRADTRANS3",
+    "scale": 1e+16,
+    "opacity_manifest_sha256": "50cbf34c09aa7a90f1009740a6bbc8ced671b13294f227986bcb4d5033b4bffe",
+    "simulator_sha256": "60f71aa5b56476ff1ae3ecd396548e30bc0a64bceb7db18c8c711862c9778cbd",
+    "settings_sha256": "907a4e2ce3d1230e6a25d7bc91ca6d445803080769dbf1a0f713d82bc5a263f6"
+  },
+  "sigma_physical": 1.25754e-17
+}

@@ -1,0 +1,10 @@
+{
+  "inputs": {
+    "control2_unit.npz": "da45fef58102aae0cc55e472e822c00f077d9a2a433a8bbd94b06a82a7d93660",
+    "control3_unit.npz": "d81398e5ada44466b8dcabd47a52ce20d8a549ab966b470ed199451528c695b5",
+    "full_fresh_unit.npz": "320c5553a63ecba273f53ae2705ab77a2d043a31ed856437ad60c6eec93ba13b",
+    "grid2_unit.npz": "e15d5a9e399ab68051f2c8ce8ee6097747a0eba64a0c3a6770ea611075dd8660",
+    "grid3_unit.npz": "45a10b1b7ed3a24ba36b48bb9b36a8dd77281b23f56e5e185c18227c7dc107a0"
+  },
+  "note": "Native pRT is used for every dataset and grid node; final split 3 remains unopened until models are frozen."
+}

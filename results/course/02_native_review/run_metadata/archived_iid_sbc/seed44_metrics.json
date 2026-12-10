@@ -1,0 +1,75 @@
+{
+  "calibration_pass": false,
+  "correction": "Archived LHS pool is descriptive; this follow-up uses IID cases",
+  "coverage": {
+    "0.5": [
+      0.4804,
+      0.507
+    ],
+    "0.68": [
+      0.6606,
+      0.6916
+    ],
+    "0.9": [
+      0.8966,
+      0.905
+    ],
+    "0.95": [
+      0.9488,
+      0.9518
+    ]
+  },
+  "dimensions": 2,
+  "maximum_coverage_error": 0.019600000000000006,
+  "n_cases": 5000,
+  "n_draws": 512,
+  "sbc_exceeds_simultaneous_band": [
+    true,
+    true
+  ],
+  "sbc_ks_deviation": [
+    0.04590354658765794,
+    0.03532104897160271
+  ],
+  "sbc_pvalues": [
+    1.3572961383920722e-09,
+    7.436722947648356e-06
+  ],
+  "scope": "Fresh IID theoretical PoC prior; 5000 independent cases shared across fits",
+  "seed": 44,
+  "simultaneous_dkw_95": 0.02093329079402921,
+  "tarp_random_point_checks": [
+    {
+      "pvalue": 0.45948970497728103,
+      "statistic": 0.012042068739577139
+    },
+    {
+      "pvalue": 0.3116219300097539,
+      "statistic": 0.013587601310400932
+    },
+    {
+      "pvalue": 0.33583068232255253,
+      "statistic": 0.013306473688666942
+    },
+    {
+      "pvalue": 0.06299397959828512,
+      "statistic": 0.018561643192018418
+    },
+    {
+      "pvalue": 0.2667428251990568,
+      "statistic": 0.014152004561857834
+    },
+    {
+      "pvalue": 0.1625573666010227,
+      "statistic": 0.01580749107273849
+    },
+    {
+      "pvalue": 0.07757209515549746,
+      "statistic": 0.017993196017210666
+    },
+    {
+      "pvalue": 0.03304105182953532,
+      "statistic": 0.02022244843993709
+    }
+  ]
+}

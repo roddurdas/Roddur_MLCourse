@@ -1,0 +1,52 @@
+{
+  "active_bins": 217,
+  "boundary_parameters": [],
+  "calls": 142,
+  "chi2_per_bin": 1.28924092025279,
+  "interpretation": "Local profiled fit; no posterior, uncertainty interval, evidence, or detection significance.",
+  "invalid_calls": 0,
+  "log10_CH4_VMR": -0.961109273412971,
+  "log10_CO2_VMR": -2.250336099277879,
+  "log10_H2O_VMR": -3.769551123845297,
+  "name": "exoTEDRF_start1",
+  "objective": 280.81249003733683,
+  "offsets_ppm": [
+    1.4906664379517451,
+    48.15728430483776
+  ],
+  "optimality": 7.375044052227223,
+  "optimizer_message": "`ftol` termination condition is satisfied.",
+  "optimizer_status": 2,
+  "optimizer_success": true,
+  "parameters": {
+    "R10_earth": 2.4883455873274696,
+    "Teq_parameter_K": 441.1815494221784,
+    "log10_CH4_over_H2He": -0.9079319783602308,
+    "log10_CO2_over_H2He": -2.197158804225139,
+    "log10_H2O_over_H2He": -3.7163738287925567,
+    "log10_cloud_bar": -4.0,
+    "mass_earth": 8.164941370237322
+  },
+  "physics": {
+    "max_radius_ratio": 1.0742660477587334,
+    "mu": 4.054593962333179,
+    "temperature_max": 586.0006358349796,
+    "temperature_min": 399.8228558722242,
+    "vmr": [
+      0.7520411946808575,
+      0.13271315200250428,
+      0.00016999998229771048,
+      0.005619062991750613,
+      0.10936811490792145,
+      8.847543466833618e-05
+    ]
+  },
+  "rms_ppm": 129.45019242103922,
+  "scipy_nfev": 23,
+  "seconds": 77.70188950095326,
+  "setting": {
+    "data_source": "exoTEDRF",
+    "exploratory": true
+  },
+  "spectral_chi2": 279.7652796948554
+}

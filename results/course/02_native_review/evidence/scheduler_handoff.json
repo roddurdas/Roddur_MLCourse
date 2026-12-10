@@ -1,0 +1,64 @@
+{
+  "started_unix": 1793039791.7243545,
+  "elapsed_seconds": 1260.1719884872437,
+  "active": [
+    {
+      "name": "prt_full25000",
+      "cores": 7,
+      "pid": 153348
+    },
+    {
+      "name": "reference_case1_seed2202",
+      "cores": 1,
+      "pid": 154757
+    },
+    {
+      "name": "reference_case2_seed1101",
+      "cores": 1,
+      "pid": 154999
+    },
+    {
+      "name": "reference_case2_seed2202",
+      "cores": 1,
+      "pid": 155814
+    }
+  ],
+  "external_pids": [],
+  "pending": [
+    "analytic_mdn_joint_n20000_seed43",
+    "analytic_mdn_joint_n20000_seed44",
+    "analytic_mdn_bulk_n20000_seed42",
+    "analytic_mdn_bulk_n20000_seed43",
+    "analytic_mdn_bulk_n20000_seed44",
+    "analytic_flow_joint_n20000_seed42",
+    "analytic_flow_joint_n20000_seed43",
+    "analytic_flow_joint_n20000_seed44",
+    "prt_mdn_joint_n20000_seed42",
+    "prt_mdn_joint_n20000_seed43",
+    "prt_mdn_joint_n20000_seed44",
+    "prt_mdn_bulk_n20000_seed42",
+    "prt_mdn_bulk_n20000_seed43",
+    "prt_mdn_bulk_n20000_seed44",
+    "prt_flow_joint_n20000_seed42",
+    "prt_flow_joint_n20000_seed43",
+    "prt_flow_joint_n20000_seed44",
+    "prt_mdn_joint_n2000_seed42",
+    "prt_mdn_joint_n5000_seed42",
+    "prt_mdn_joint_n10000_seed42"
+  ],
+  "finished": [
+    {
+      "name": "archived_iid_sbc",
+      "returncode": 0
+    },
+    {
+      "name": "reference_case0_seed2202",
+      "returncode": 0
+    },
+    {
+      "name": "reference_case1_seed1101",
+      "returncode": 0
+    }
+  ],
+  "cpu_core_budget": 10
+}

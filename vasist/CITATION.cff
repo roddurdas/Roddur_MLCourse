@@ -1,0 +1,28 @@
+cff-version: 1.2.0
+message: "Please cite Vasist et al. (2023) and the original sbi-ear code when using this reproduction."
+title: "Vasist et al. atmospheric retrieval reproduction workflow"
+type: software
+version: 0.1.0
+authors:
+  - name: "Vasist reproduction contributors"
+preferred-citation:
+  type: article
+  title: "Neural posterior estimation for exoplanetary atmospheric retrieval"
+  authors:
+    - family-names: Vasist
+      given-names: Malavika
+    - family-names: Rozet
+      given-names: François
+    - family-names: Absil
+      given-names: Olivier
+    - family-names: Mollière
+      given-names: Paul
+    - family-names: Nasedkin
+      given-names: Evert
+    - family-names: Louppe
+      given-names: Gilles
+  year: 2023
+  doi: 10.1051/0004-6361/202245263
+  journal: Astronomy & Astrophysics
+  volume: 672
+  start: A147

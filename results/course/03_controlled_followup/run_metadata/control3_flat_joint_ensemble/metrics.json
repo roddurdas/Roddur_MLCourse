@@ -1,0 +1,131 @@
+{
+  "calibration_pass": true,
+  "coverage": {
+    "0.5": [
+      0.472,
+      0.518,
+      0.524
+    ],
+    "0.68": [
+      0.6526666666666666,
+      0.682,
+      0.688
+    ],
+    "0.9": [
+      0.8913333333333333,
+      0.896,
+      0.9106666666666666
+    ],
+    "0.95": [
+      0.936,
+      0.9486666666666667,
+      0.956
+    ]
+  },
+  "dimensions": 3,
+  "encoder": "flat",
+  "ensemble_members": [
+    "control3_flat_joint_seed42",
+    "control3_flat_joint_seed43",
+    "control3_flat_joint_seed44"
+  ],
+  "joint_classifier": {
+    "accuracy": 0.5155555555555555,
+    "alpha_each": 0.0013157894736842105,
+    "fitting_cases": 1050,
+    "paired_permutation_pvalue": 0.1657,
+    "reject_familywise": false,
+    "scope": "Supplemental joint-pair check, not a local conditional classifier proof",
+    "testing_cases": 450
+  },
+  "maximum_coverage_error": 0.028000000000000025,
+  "median_68_contraction": [
+    0.6722311846323004,
+    0.9196824351011474,
+    0.9099169452100903
+  ],
+  "median_68_width": [
+    0.8924477660655974,
+    27.575399428606033,
+    0.24585080981254576
+  ],
+  "mode": "joint",
+  "n_cases": 1500,
+  "n_draws": 512,
+  "name": "control3_flat_joint_ensemble",
+  "physical_calibration_pass": null,
+  "problem": "control3",
+  "sbc_exceeds_simultaneous_band": [
+    false,
+    false,
+    false
+  ],
+  "sbc_ks_deviation": [
+    0.02775814466687465,
+    0.021806353440275927,
+    0.02841254701581114
+  ],
+  "sbc_pvalues": [
+    0.19439255541738387,
+    0.46710616395403337,
+    0.17406096937337545
+  ],
+  "science_mae": [
+    0.42560256049166045,
+    12.748095697247981,
+    0.11337766854216669
+  ],
+  "science_mae_gain": [
+    0.5782765730311735,
+    0.8995563578014267,
+    0.8877973880681769
+  ],
+  "science_names": [
+    "log10 H2O VMR",
+    "equilibrium temperature K",
+    "log10 cloud bar"
+  ],
+  "science_prior_mae": [
+    1.0091982879649717,
+    126.91789562992433,
+    1.0104726315199997
+  ],
+  "scope": "Predeclared equal mixture of every seed, not a selected successful seed",
+  "seed": 90552,
+  "simultaneous_dkw_95": 0.03994784826404732,
+  "tarp_random_point_checks": [
+    {
+      "pvalue": 0.2039662655280149,
+      "statistic": 0.027468334699948083
+    },
+    {
+      "pvalue": 0.15857824675182275,
+      "statistic": 0.02895258355377861
+    },
+    {
+      "pvalue": 0.06977972939545796,
+      "statistic": 0.0333314693671245
+    },
+    {
+      "pvalue": 0.10429481880200253,
+      "statistic": 0.03126493864802232
+    },
+    {
+      "pvalue": 0.5812721874263433,
+      "statistic": 0.019963026743603063
+    },
+    {
+      "pvalue": 0.6392826983206852,
+      "statistic": 0.019069415219181762
+    },
+    {
+      "pvalue": 0.23536425607867506,
+      "statistic": 0.026585645408707115
+    },
+    {
+      "pvalue": 0.6816919252832485,
+      "statistic": 0.01841984003681668
+    }
+  ],
+  "test_nll_unit": -6.049272556095508
+}

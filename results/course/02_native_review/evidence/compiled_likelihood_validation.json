@@ -1,0 +1,9 @@
+{
+  "compiled_seconds": 0.3349134279997088,
+  "compiler": "g++ -O3 -std=c++17 -shared -fPIC; no fast-math",
+  "max_absolute_log_likelihood_difference": 5.122274160385132e-09,
+  "numerical_equivalence_pass": true,
+  "points": 1010,
+  "python_seconds": 1.9471591539913788,
+  "source_sha256": "7f2810d9a82a5d4b07cb2d6c0fcf6192561fc16f4d2a8b3ecaf25ae6072b35c1"
+}

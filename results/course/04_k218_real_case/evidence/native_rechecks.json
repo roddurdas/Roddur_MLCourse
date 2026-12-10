@@ -1,0 +1,37 @@
+{
+  "interpretation": "Fresh native deterministic forward checks, not posterior predictive coverage or EOS validation",
+  "joint_interior_examples": [
+    {
+      "R10_from_interior": 2.5483832778532634,
+      "age_gyr": 5.0,
+      "f_hhe": 0.0188294806726642,
+      "f_water": 0.0,
+      "maximum_spectral_difference_ppm": 2.2737367544323206e-12
+    },
+    {
+      "R10_from_interior": 2.548383277853264,
+      "age_gyr": 5.0,
+      "f_hhe": 0.0023788853485593,
+      "f_water": 0.2494052786628601,
+      "maximum_spectral_difference_ppm": 0.0
+    }
+  ],
+  "recomputed_fits": [
+    {
+      "bins": 167,
+      "maximum_recompute_difference_ppm": 0.0,
+      "run": "baseline_start1"
+    },
+    {
+      "bins": 214,
+      "maximum_recompute_difference_ppm": 0.0,
+      "run": "FIREFLy_start0"
+    },
+    {
+      "bins": 217,
+      "maximum_recompute_difference_ppm": 0.0,
+      "run": "exoTEDRF_start0"
+    }
+  ],
+  "status": "passed"
+}

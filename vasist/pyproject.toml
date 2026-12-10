@@ -1,0 +1,16 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "vasist-reproduction"
+version = "0.1.0"
+description = "Auditable reproduction workflow for Vasist et al. arXiv:2301.06575v2"
+requires-python = ">=3.10"
+dependencies = ["numpy", "scipy", "matplotlib", "h5py", "torch", "zuko==1.6.0", "lampe==0.9.0", "petitRADTRANS==3.4.0", "species==0.11.2", "corner", "pymultinest", "exo-k", "mpi4py>=4.1"]
+
+[project.scripts]
+vasist = "vasist.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]

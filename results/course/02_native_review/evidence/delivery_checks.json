@@ -1,0 +1,24 @@
+{
+  "study": "October Presentation 3 revised twelve-target simulator",
+  "prt_shape": [25000, 100],
+  "all_prt_depths_finite": true,
+  "posterior_array_files_checked": 21,
+  "posterior_shape_per_fit": [2000, 512, 12],
+  "all_posterior_coordinates_finite_and_in_unit_bounds": true,
+  "test_row_identity_verified_for_every_fit": true,
+  "saved_truth_matches_design_for_every_fit": true,
+  "matched_comparison_records": 27,
+  "csv_rows_excluding_header": {
+    "run_summary": 21,
+    "parameter_calibration": 252,
+    "physical_calibration": 294
+  },
+  "presentation_pages": 6,
+  "presentation_size_points": [1152, 648],
+  "figure_book_pages": 10,
+  "out_of_page_presentation_text_words": 0,
+  "presentation_fonts_embedded": true,
+  "software_tests_passed": 96,
+  "numerical_reference_convergence_certified": false,
+  "physical_retrieval_validated": false
+}

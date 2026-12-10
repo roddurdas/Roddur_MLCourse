@@ -1,0 +1,60 @@
+project:
+  seed: 42
+  output_dir: artifacts/poc
+
+simulation:
+  n_simulations: 10000
+  n_wavelengths: 100
+  wavelength_min_um: 0.6
+  wavelength_max_um: 5.3
+  mass_min_earth: 1.0
+  mass_max_earth: 8.0
+  radius_min_earth: 1.0
+  radius_max_earth: 3.5
+  equilibrium_temperature_min_k: 200.0
+  equilibrium_temperature_max_k: 1200.0
+  age_min_gyr: 1.0
+  age_max_gyr: 10.0
+  stellar_radius_solar: 0.45
+  mass_fraction_hhe_min: 0.0001
+  mass_fraction_hhe_max: 0.20
+  log_x_h2o_min: -6.0
+  log_x_h2o_max: -1.0
+  log_x_co2_min: -8.0
+  log_x_co2_max: -2.0
+  log_x_ch4_min: -8.0
+  log_x_ch4_max: -2.0
+  log_cloud_pressure_min_bar: -5.0
+  log_cloud_pressure_max_bar: 1.0
+  mass_relative_error: 0.05
+  radius_relative_error: 0.02
+  noise_floor_ppm: 20.0
+  photon_noise_ppm_at_1um: 50.0
+  n_transits: 1
+
+split:
+  train_fraction: 0.70
+  validation_fraction: 0.15
+  test_fraction: 0.15
+
+model:
+  n_components: 5
+  hidden_dim: 128
+  dropout: 0.05
+  min_scale: 0.001
+
+training:
+  batch_size: 256
+  max_epochs: 120
+  learning_rate: 0.0003
+  weight_decay: 0.0001
+  patience: 18
+  gradient_clip_norm: 5.0
+  num_workers: 0
+
+evaluation:
+  n_posterior_samples: 512
+  coverage_levels: [0.50, 0.68, 0.90, 0.95]
+  coverage_tolerance: 0.10
+  minimum_mae_improvement_fraction: 0.05
+

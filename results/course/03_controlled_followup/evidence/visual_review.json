@@ -1,0 +1,24 @@
+{
+  "status": "passed",
+  "reviewed_at_utc": "2026-10-27T15:25:07Z",
+  "presentation_pages_reviewed": 6,
+  "primary_figures_reviewed": 12,
+  "additional_calibration_reference_figures_reviewed": 2,
+  "presentation_aspect_ratio": "16:9",
+  "fonts_embedded": true,
+  "out_of_page_text_boxes": 0,
+  "presentation_words_checked": 532,
+  "root_markdown_em_dashes": 0,
+  "earlier_archive_checksum_verification": "passed unchanged",
+  "five_pinned_opacity_hashes": "unchanged after normalizing old list and new mapping schemas",
+  "review_notes": [
+    "Rendered all six final PDF pages and reviewed their text, plots and footer.",
+    "Reviewed the twelve primary figures, updated detailed model flow, full-coordinate rank residuals and native importance-reference appendix.",
+    "Shortened crowded labels, reduced paired-comparison tick density and made the compact-prior correction explicit.",
+    "Main slides and notes retain the failed 2D global rule, the full-model rank miss, exploratory conditional discrepancies and unresolved reference case.",
+    "The 3D global pass is not advertised as complete conditional or physical validation.",
+    "All 33 frozen checkpoint hashes, fresh-case row identities, source snapshots, compact masks and dataset hashes passed automated checks.",
+    "Native importance weights were independently recomputed from saved native spectra and complete proposal densities; all 8192 rows were retained.",
+    "The UI/UX skill informed readable typography, contrast and explicit uncertainty labels."
+  ]
+}

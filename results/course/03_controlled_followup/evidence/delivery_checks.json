@@ -1,0 +1,13 @@
+{
+  "status": "automated_checks_passed",
+  "checked_at_utc": "2026-10-27T15:27:47.171541+00:00",
+  "individual_fits": 33,
+  "mixtures": 5,
+  "native_main_rows": 66154,
+  "native_predictive_rows": 768,
+  "figures": 12,
+  "slide_pages": 6,
+  "calibration_coordinate_rows": 266,
+  "checkpoint_freeze_unchanged": true,
+  "native_importance_rows": 8192
+}

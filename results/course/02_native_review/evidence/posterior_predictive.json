@@ -1,0 +1,71 @@
+{
+  "cases": [
+    {
+      "case": 0,
+      "known_synthetic_truth_noise_chi_square": 137.25946828760001,
+      "known_synthetic_truth_noise_tail": 0.007976429500220098,
+      "mean_mass": 3.0397933881203483,
+      "median_log_likelihood": -582.9879405520826,
+      "n_draws": 256,
+      "seed": 3303,
+      "spectral_chi_square_posterior_predictive_tail": 0.00390625,
+      "spectral_predictive_95_bin_fraction": 0.88
+    },
+    {
+      "case": 0,
+      "known_synthetic_truth_noise_chi_square": 137.25946828760001,
+      "known_synthetic_truth_noise_tail": 0.007976429500220098,
+      "mean_mass": 3.039946600990757,
+      "median_log_likelihood": -583.0431810804839,
+      "n_draws": 256,
+      "seed": 4404,
+      "spectral_chi_square_posterior_predictive_tail": 0.0078125,
+      "spectral_predictive_95_bin_fraction": 0.9
+    },
+    {
+      "case": 1,
+      "known_synthetic_truth_noise_chi_square": 116.45351290383547,
+      "known_synthetic_truth_noise_tail": 0.124726297966022,
+      "mean_mass": 1.1060798332420623,
+      "median_log_likelihood": -569.7308387367951,
+      "n_draws": 256,
+      "seed": 3303,
+      "spectral_chi_square_posterior_predictive_tail": 0.1640625,
+      "spectral_predictive_95_bin_fraction": 0.94
+    },
+    {
+      "case": 1,
+      "known_synthetic_truth_noise_chi_square": 116.45351290383547,
+      "known_synthetic_truth_noise_tail": 0.124726297966022,
+      "mean_mass": 1.0975945409147858,
+      "median_log_likelihood": -568.7547050512778,
+      "n_draws": 256,
+      "seed": 4404,
+      "spectral_chi_square_posterior_predictive_tail": 0.2109375,
+      "spectral_predictive_95_bin_fraction": 0.94
+    },
+    {
+      "case": 2,
+      "known_synthetic_truth_noise_chi_square": 122.24731003875553,
+      "known_synthetic_truth_noise_tail": 0.06476688861042812,
+      "mean_mass": 4.628503680020153,
+      "median_log_likelihood": -576.1412696518373,
+      "n_draws": 256,
+      "seed": 3303,
+      "spectral_chi_square_posterior_predictive_tail": 0.06640625,
+      "spectral_predictive_95_bin_fraction": 0.95
+    },
+    {
+      "case": 2,
+      "known_synthetic_truth_noise_chi_square": 122.24731003875553,
+      "known_synthetic_truth_noise_tail": 0.06476688861042812,
+      "mean_mass": 4.633916415050501,
+      "median_log_likelihood": -575.9704892333485,
+      "n_draws": 256,
+      "seed": 4404,
+      "spectral_chi_square_posterior_predictive_tail": 0.08203125,
+      "spectral_predictive_95_bin_fraction": 0.91
+    }
+  ],
+  "scope": "Matched-reference posterior predictive; all nuisance coordinates sampled"
+}

@@ -1,0 +1,31 @@
+{
+  "backend": "pRT3 port",
+  "checkpoint": "runs/smoke/best.pt",
+  "checkpoint_sha256": "069bc6bd6d0cdef8d49262d80b152547d636d2b6b21e3810870fdc12e94c8290",
+  "data_identity": {
+    "samples": 2000,
+    "seed": 20261120,
+    "resolution": 400,
+    "input_data": "/home/roddur/mlwork1/Vasist/data/input_data",
+    "bins": 379,
+    "backend": "petitRADTRANS3",
+    "scale": 1e+16,
+    "opacity_manifest_sha256": "50cbf34c09aa7a90f1009740a6bbc8ced671b13294f227986bcb4d5033b4bffe",
+    "simulator_sha256": "60f71aa5b56476ff1ae3ecd396548e30bc0a64bceb7db18c8c711862c9778cbd",
+    "settings_sha256": "907a4e2ce3d1230e6a25d7bc91ca6d445803080769dbf1a0f713d82bc5a263f6"
+  },
+  "compact": true,
+  "epoch": 31,
+  "posterior_samples": 1024,
+  "posterior_sampling_seconds": 16.627309799194336,
+  "sigma": 1.25754e-17,
+  "out_of_prior_fraction": 0.6953125,
+  "noise_seed": 20261121,
+  "published_results_reproduced": false,
+  "coverage_cases": 20,
+  "coverage_mc_draws": 128,
+  "coverage_max_abs_deviation": 0.09999999999999998,
+  "multinest_comparison": false,
+  "predictive_requested": 128,
+  "predictive_valid": 34
+}
